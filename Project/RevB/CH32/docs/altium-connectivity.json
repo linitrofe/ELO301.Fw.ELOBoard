@@ -1,0 +1,738 @@
+{
+  "net_count": 30,
+  "nets": [
+    {
+      "net": "NRST",
+      "pad_count": 6,
+      "airline_mst_mils": 2140.6,
+      "pads": [
+        {
+          "designator": "U200",
+          "pin": "12",
+          "x": -212.598,
+          "y": 373.031
+        },
+        {
+          "designator": "R305",
+          "pin": "2",
+          "x": -621.063,
+          "y": -907.589
+        },
+        {
+          "designator": "C205",
+          "pin": "2",
+          "x": -251.969,
+          "y": 233.268
+        },
+        {
+          "designator": "Q500",
+          "pin": "3",
+          "x": -531.496,
+          "y": -716.535
+        },
+        {
+          "designator": "J400",
+          "pin": "14",
+          "x": -950,
+          "y": 314.961
+        },
+        {
+          "designator": "TP301",
+          "pin": "1",
+          "x": -712.598,
+          "y": -906.811
+        }
+      ]
+    },
+    {
+      "net": "SWDIO",
+      "pad_count": 3,
+      "airline_mst_mils": 1530.4,
+      "pads": [
+        {
+          "designator": "U200",
+          "pin": "45",
+          "x": 240.157,
+          "y": 530.512
+        },
+        {
+          "designator": "U501",
+          "pin": "28",
+          "x": -258.808,
+          "y": -741.24
+        },
+        {
+          "designator": "TP504",
+          "pin": "1",
+          "x": -433.071,
+          "y": -535.433
+        }
+      ]
+    },
+    {
+      "net": "SWCLK",
+      "pad_count": 4,
+      "airline_mst_mils": 1440.9,
+      "pads": [
+        {
+          "designator": "U200",
+          "pin": "46",
+          "x": 240.157,
+          "y": 550.197
+        },
+        {
+          "designator": "U501",
+          "pin": "1",
+          "x": -46.21,
+          "y": -741.24
+        },
+        {
+          "designator": "R200",
+          "pin": "2",
+          "x": 237.216,
+          "y": 658.465
+        },
+        {
+          "designator": "TP503",
+          "pin": "1",
+          "x": 87.645,
+          "y": -454.273
+        }
+      ]
+    },
+    {
+      "net": "+3.3V_DAP",
+      "pad_count": 9,
+      "airline_mst_mils": 1252.6,
+      "pads": [
+        {
+          "designator": "C505",
+          "pin": "2",
+          "x": 197.047,
+          "y": -616.24
+        },
+        {
+          "designator": "U502",
+          "pin": "5",
+          "x": 185.039,
+          "y": -681.102
+        },
+        {
+          "designator": "U501",
+          "pin": "6",
+          "x": -46.21,
+          "y": -616.24
+        },
+        {
+          "designator": "C502",
+          "pin": "2",
+          "x": 122.047,
+          "y": -616.24
+        },
+        {
+          "designator": "C501",
+          "pin": "2",
+          "x": 54.134,
+          "y": -616.24
+        },
+        {
+          "designator": "R504",
+          "pin": "2",
+          "x": -449.212,
+          "y": -828.769
+        },
+        {
+          "designator": "R502",
+          "pin": "2",
+          "x": -429.134,
+          "y": -716.24
+        },
+        {
+          "designator": "J501",
+          "pin": "1",
+          "x": 241.339,
+          "y": -1059.055
+        },
+        {
+          "designator": "TP505",
+          "pin": "1",
+          "x": -418.701,
+          "y": -869.872
+        }
+      ]
+    },
+    {
+      "net": "CH32_PB.8",
+      "pad_count": 2,
+      "airline_mst_mils": 928.8,
+      "pads": [
+        {
+          "designator": "U501",
+          "pin": "5",
+          "x": -46.21,
+          "y": -641.24
+        },
+        {
+          "designator": "J403",
+          "pin": "9",
+          "x": 850,
+          "y": -885.039
+        }
+      ]
+    },
+    {
+      "net": "CH32_PA.0",
+      "pad_count": 2,
+      "airline_mst_mils": 928.8,
+      "pads": [
+        {
+          "designator": "U501",
+          "pin": "9",
+          "x": -46.21,
+          "y": -541.24
+        },
+        {
+          "designator": "J403",
+          "pin": "10",
+          "x": 850,
+          "y": -785.039
+        }
+      ]
+    },
+    {
+      "net": "MODE_S",
+      "pad_count": 2,
+      "airline_mst_mils": 917.2,
+      "pads": [
+        {
+          "designator": "U501",
+          "pin": "15",
+          "x": -258.808,
+          "y": -416.24
+        },
+        {
+          "designator": "J502",
+          "pin": "1",
+          "x": 241.339,
+          "y": -1185.039
+        }
+      ]
+    },
+    {
+      "net": "CH32_PA.1",
+      "pad_count": 2,
+      "airline_mst_mils": 912.0,
+      "pads": [
+        {
+          "designator": "U501",
+          "pin": "10",
+          "x": -46.21,
+          "y": -516.24
+        },
+        {
+          "designator": "J403",
+          "pin": "11",
+          "x": 850,
+          "y": -685.039
+        }
+      ]
+    },
+    {
+      "net": "CH32_PA.6",
+      "pad_count": 2,
+      "airline_mst_mils": 907.7,
+      "pads": [
+        {
+          "designator": "U501",
+          "pin": "13",
+          "x": -46.21,
+          "y": -441.24
+        },
+        {
+          "designator": "J403",
+          "pin": "12",
+          "x": 850,
+          "y": -585.039
+        }
+      ]
+    },
+    {
+      "net": "CH32_PB.0",
+      "pad_count": 2,
+      "airline_mst_mils": 898.8,
+      "pads": [
+        {
+          "designator": "U501",
+          "pin": "14",
+          "x": -46.21,
+          "y": -416.24
+        },
+        {
+          "designator": "J403",
+          "pin": "13",
+          "x": 850,
+          "y": -485.039
+        }
+      ]
+    },
+    {
+      "net": "G0TX_CHRX",
+      "pad_count": 3,
+      "airline_mst_mils": 804.5,
+      "pads": [
+        {
+          "designator": "U200",
+          "pin": "19",
+          "x": -94.488,
+          "y": 215.551
+        },
+        {
+          "designator": "U501",
+          "pin": "12",
+          "x": -46.21,
+          "y": -466.24
+        },
+        {
+          "designator": "TP501",
+          "pin": "1",
+          "x": -226.224,
+          "y": -370.309
+        }
+      ]
+    },
+    {
+      "net": "G0RX_CHTX",
+      "pad_count": 3,
+      "airline_mst_mils": 791.1,
+      "pads": [
+        {
+          "designator": "U200",
+          "pin": "20",
+          "x": -74.803,
+          "y": 215.551
+        },
+        {
+          "designator": "U501",
+          "pin": "11",
+          "x": -46.21,
+          "y": -491.24
+        },
+        {
+          "designator": "TP502",
+          "pin": "1",
+          "x": -129.921,
+          "y": -492.126
+        }
+      ]
+    },
+    {
+      "net": "CH32_PA.5",
+      "pad_count": 2,
+      "airline_mst_mils": 746.7,
+      "pads": [
+        {
+          "designator": "U501",
+          "pin": "16",
+          "x": -258.808,
+          "y": -441.24
+        },
+        {
+          "designator": "J400",
+          "pin": "6",
+          "x": -850,
+          "y": 14.961
+        }
+      ]
+    },
+    {
+      "net": "CH32_PA.7",
+      "pad_count": 2,
+      "airline_mst_mils": 703.4,
+      "pads": [
+        {
+          "designator": "U501",
+          "pin": "17",
+          "x": -258.808,
+          "y": -466.24
+        },
+        {
+          "designator": "J400",
+          "pin": "7",
+          "x": -850,
+          "y": -85.039
+        }
+      ]
+    },
+    {
+      "net": "CH32_PB.10",
+      "pad_count": 2,
+      "airline_mst_mils": 665.8,
+      "pads": [
+        {
+          "designator": "U501",
+          "pin": "18",
+          "x": -258.808,
+          "y": -491.24
+        },
+        {
+          "designator": "J400",
+          "pin": "8",
+          "x": -850,
+          "y": -185.039
+        }
+      ]
+    },
+    {
+      "net": "CH32_PA.10",
+      "pad_count": 2,
+      "airline_mst_mils": 622.1,
+      "pads": [
+        {
+          "designator": "U501",
+          "pin": "26",
+          "x": -258.808,
+          "y": -691.24
+        },
+        {
+          "designator": "J401",
+          "pin": "6",
+          "x": -850,
+          "y": -885.039
+        }
+      ]
+    },
+    {
+      "net": "CH32_NRST",
+      "pad_count": 3,
+      "airline_mst_mils": 621.5,
+      "pads": [
+        {
+          "designator": "C503",
+          "pin": "2",
+          "x": 197.835,
+          "y": -558.268
+        },
+        {
+          "designator": "U501",
+          "pin": "8",
+          "x": -46.21,
+          "y": -566.24
+        },
+        {
+          "designator": "J503",
+          "pin": "1",
+          "x": 241.339,
+          "y": -933.071
+        }
+      ]
+    },
+    {
+      "net": "CH32_PB.15",
+      "pad_count": 2,
+      "airline_mst_mils": 614.8,
+      "pads": [
+        {
+          "designator": "U501",
+          "pin": "23",
+          "x": -258.808,
+          "y": -616.24
+        },
+        {
+          "designator": "J401",
+          "pin": "5",
+          "x": -850,
+          "y": -785.039
+        }
+      ]
+    },
+    {
+      "net": "CH32_PB.11",
+      "pad_count": 2,
+      "airline_mst_mils": 605.6,
+      "pads": [
+        {
+          "designator": "U501",
+          "pin": "19",
+          "x": -258.808,
+          "y": -516.24
+        },
+        {
+          "designator": "J401",
+          "pin": "1",
+          "x": -850,
+          "y": -385.039
+        }
+      ]
+    },
+    {
+      "net": "CH32_PB.14",
+      "pad_count": 2,
+      "airline_mst_mils": 598.6,
+      "pads": [
+        {
+          "designator": "U501",
+          "pin": "22",
+          "x": -258.808,
+          "y": -591.24
+        },
+        {
+          "designator": "J401",
+          "pin": "4",
+          "x": -850,
+          "y": -685.039
+        }
+      ]
+    },
+    {
+      "net": "CH32_PB.1",
+      "pad_count": 2,
+      "airline_mst_mils": 593.9,
+      "pads": [
+        {
+          "designator": "U501",
+          "pin": "20",
+          "x": -258.808,
+          "y": -541.24
+        },
+        {
+          "designator": "J401",
+          "pin": "2",
+          "x": -850,
+          "y": -485.039
+        }
+      ]
+    },
+    {
+      "net": "CH32_PB.13",
+      "pad_count": 2,
+      "airline_mst_mils": 591.5,
+      "pads": [
+        {
+          "designator": "U501",
+          "pin": "21",
+          "x": -258.808,
+          "y": -566.24
+        },
+        {
+          "designator": "J401",
+          "pin": "3",
+          "x": -850,
+          "y": -585.039
+        }
+      ]
+    },
+    {
+      "net": "NetJ501_2",
+      "pad_count": 3,
+      "airline_mst_mils": 581.2,
+      "pads": [
+        {
+          "designator": "U501",
+          "pin": "4",
+          "x": -46.21,
+          "y": -666.24
+        },
+        {
+          "designator": "R505",
+          "pin": "2",
+          "x": 56.594,
+          "y": -675.098
+        },
+        {
+          "designator": "J501",
+          "pin": "2",
+          "x": 341.339,
+          "y": -1059.055
+        }
+      ]
+    },
+    {
+      "net": "USBCHA_P",
+      "pad_count": 5,
+      "airline_mst_mils": 431.4,
+      "pads": [
+        {
+          "designator": "U501",
+          "pin": "3",
+          "x": -46.21,
+          "y": -691.24
+        },
+        {
+          "designator": "U500",
+          "pin": "3",
+          "x": -184.055,
+          "y": -828.74
+        },
+        {
+          "designator": "U500",
+          "pin": "4",
+          "x": -184.055,
+          "y": -919.291
+        },
+        {
+          "designator": "J500",
+          "pin": "B6",
+          "x": -129.921,
+          "y": -1053.15
+        },
+        {
+          "designator": "J500",
+          "pin": "A6",
+          "x": -163.386,
+          "y": -1000
+        }
+      ]
+    },
+    {
+      "net": "USBCHA_N",
+      "pad_count": 5,
+      "airline_mst_mils": 365.6,
+      "pads": [
+        {
+          "designator": "U501",
+          "pin": "2",
+          "x": -46.21,
+          "y": -716.24
+        },
+        {
+          "designator": "U500",
+          "pin": "6",
+          "x": -109.252,
+          "y": -919.291
+        },
+        {
+          "designator": "U500",
+          "pin": "1",
+          "x": -109.252,
+          "y": -828.74
+        },
+        {
+          "designator": "J500",
+          "pin": "B7",
+          "x": -163.386,
+          "y": -1053.15
+        },
+        {
+          "designator": "J500",
+          "pin": "A7",
+          "x": -129.921,
+          "y": -1000
+        }
+      ]
+    },
+    {
+      "net": "STM32_RST",
+      "pad_count": 3,
+      "airline_mst_mils": 235.3,
+      "pads": [
+        {
+          "designator": "U501",
+          "pin": "24",
+          "x": -258.808,
+          "y": -641.24
+        },
+        {
+          "designator": "Q500",
+          "pin": "1",
+          "x": -494.094,
+          "y": -637.795
+        },
+        {
+          "designator": "R503",
+          "pin": "2",
+          "x": -364.665,
+          "y": -641.24
+        }
+      ]
+    },
+    {
+      "net": "CH_LED",
+      "pad_count": 2,
+      "airline_mst_mils": 162.7,
+      "pads": [
+        {
+          "designator": "D500",
+          "pin": "K",
+          "x": -265.748,
+          "y": -828.769
+        },
+        {
+          "designator": "U501",
+          "pin": "25",
+          "x": -258.808,
+          "y": -666.24
+        }
+      ]
+    },
+    {
+      "net": "NetR502_1",
+      "pad_count": 2,
+      "airline_mst_mils": 109.3,
+      "pads": [
+        {
+          "designator": "U501",
+          "pin": "27",
+          "x": -258.808,
+          "y": -716.24
+        },
+        {
+          "designator": "R502",
+          "pin": "1",
+          "x": -368.11,
+          "y": -716.24
+        }
+      ]
+    },
+    {
+      "net": "NetD500_A",
+      "pad_count": 2,
+      "airline_mst_mils": 63.4,
+      "pads": [
+        {
+          "designator": "D500",
+          "pin": "A",
+          "x": -324.803,
+          "y": -828.769
+        },
+        {
+          "designator": "R504",
+          "pin": "1",
+          "x": -388.189,
+          "y": -828.769
+        }
+      ]
+    },
+    {
+      "net": "GND",
+      "pad_count": 74,
+      "airline_mst_mils": null,
+      "pads_truncated": true,
+      "pads": [
+        {
+          "designator": "U501",
+          "pin": "7",
+          "x": -46.21,
+          "y": -591.24
+        },
+        {
+          "designator": "Q500",
+          "pin": "2",
+          "x": -568.898,
+          "y": -637.795
+        },
+        {
+          "designator": "J503",
+          "pin": "2",
+          "x": 341.339,
+          "y": -933.071
+        },
+        {
+          "designator": "J502",
+          "pin": "2",
+          "x": 341.339,
+          "y": -1185.039
+        }
+      ]
+    }
+  ]
+}

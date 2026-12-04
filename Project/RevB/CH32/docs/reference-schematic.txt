@@ -1,0 +1,107 @@
+               1                               2                                                                   3                                       4                                             5                                   6
+     USB
+    11          B1A12              VBUS                      +5V                           V0        HT7233                +3.3V                               R0
+            GND                           F0
+    22          B4A9                                                                  3    VIN       VOUT      2
+           VBUS
+                B5                                                                                                                                             1k
+            CC2
+
+
+
+
+                                                                                                 GND
+                A8                                                                                                                                                           PWR
+           SBU1         R10 5.1k                                    C0                                                         C1          C2      C3
+                B6                                                  2.2uF                                                      2.2uF       0.1uF   0.1uF
+            DP2         USB_D-
+                A7
+            DN1
+
+
+
+
+                                                                                                 1
+                A6      USB_D+
+            DP1
+                B7      R11 5.1k
+            DN2
+A               A5                                                                                                                                                                                                                                   A
+            CC1
+                B8
+           SBU2
+    33          A4B9    VBUS
+           VBUS
+    44          A1B12
+            GND
+
+
+
+
+                                                                                      U1                                                                               +5V                   HDR                    +3.3V
+                                                              R8
+                                                                             1                                      20   SYS_SWC                                                           1        2
+                                                                                      BOOT0             PA14                                                                                  1   2
+                                                                             2                                      19   SYS_SWD                                                           3        4     JTAG_RST
+                                                              10k                     PF0/XIN           PA13                                                                                  3   4
+                                                                             3                                      18   USB_D+                                            JTAG_TMS_O      5        6     JTAG_TDO_O
+                                                                                      PF1/XOUT          PA12                                                                                  5   6
+                                                           SYS_RST           4                                      17   USB_D-                                            JTAG_TCK_O      7        8     JTAG_TDI_O
+                                                                                      NRST              PA11                                                                                  7   8
+
+
+
+
+                                                   +3.3V
+                                                                             5                                      16                                                     UART_RXD        9        10    SYS_SWD
+                                                                                      VDDA               VDD                           +3.3V                                                  9  10
+                                                           JTAG_TMS          6                                      15                                                     UART_TXD       11        12    SYS_SWC
+                                                                                      PA0                VSS                                                                                  11 12
+                                                           JTAG_TCK          7                                      14
+                                                                                      PA1                PB1
+                                                           UART_TXD          8                                      13   JTAG_TDI
+                                                                                      PA2                PA7
+                                                           UART_RXD          9                                      12   JTAG_TDO
+                                                                                      PA3                PA6
+                                                           JTAG_RST         10                                      11   LED_SWD
+                                                                                      PA4                PA5
+B                                                                                                                                                                          JTAG_TMS        R4     100     JTAG_TMS_O                                 B
+                                                                                                                                                                           JTAG_TCK        R5     100     JTAG_TCK_O
+                                                                                                                                                                           JTAG_TDI        R6     100     JTAG_TDI_O
+                                                                                                                                                                           JTAG_TDO        R7     100     JTAG_TDO_O
+
+
+                                          +3.3V                                                        +3.3V               +3.3V
+                                                                            LED_SWD
+
+
+
+
+                                                    R9                                R1                      R2               R3
+                                                    10k                               1k                      1k               1k
+                                                           SYS_RST
+                                                                                      SWD                     UTX              URX
+                                                    C9
+                                                    1uF
+
+
+                                                                                                            UART_TXD          UART_RXD
+C                                                                                                                                                                                                                                                    C
+
+
+
+
+                                                                                                                                                                                                             Update Date        2025-05-07
+                                                                                                        Schematic                                              DAPLink
+                                                                                                                                                                                                             Create Date        2022-11-13
+                                                                                                        Page                                                        Core                                     Part Number
+                                                                                                        Drawed
+D
+                                                                                                        Reviewed                                                                                         DAPLink                                     D
+
+
+                                                                                                                                                                VER                SIZE                      PAGE           1      OF            1
+
+                                                                                                                                                               V1.0                 A4                                 嘉立创EDA
+               1                               2                                                                   3                                       4                                             5                                   6
+

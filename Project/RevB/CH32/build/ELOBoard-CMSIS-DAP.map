@@ -1,0 +1,1288 @@
+Archive member included to satisfy reference by file (symbol)
+
+c:/mounriver/mounriver_studio2/resources/app/resources/win32/components/wch/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/rv32imac/ilp32\libgcc.a(_divdi3.o)
+                              build/vendor_Peripheral_src_ch32v20x_usart.c.o (__divdi3)
+c:/mounriver/mounriver_studio2/resources/app/resources/win32/components/wch/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/rv32imac/ilp32\libgcc.a(_udivdi3.o)
+                              build/vendor_Peripheral_src_ch32v20x_usart.c.o (__udivdi3)
+c:/mounriver/mounriver_studio2/resources/app/resources/win32/components/wch/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/rv32imac/ilp32\libgcc.a(save-restore.o)
+                              build/DAP_Source_DAP.c.o (__riscv_save_12)
+c:/mounriver/mounriver_studio2/resources/app/resources/win32/components/wch/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/rv32imac/ilp32\libgcc.a(_clz.o)
+                              c:/mounriver/mounriver_studio2/resources/app/resources/win32/components/wch/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/rv32imac/ilp32\libgcc.a(_divdi3.o) (__clz_tab)
+c:/mounriver/mounriver_studio2/resources/app/resources/win32/components/wch/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib/rv32imac/ilp32\libg_nano.a(lib_a-memcpy.o)
+                              build/src_USB_Device_usb_desc.c.o (memcpy)
+c:/mounriver/mounriver_studio2/resources/app/resources/win32/components/wch/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib/rv32imac/ilp32\libg_nano.a(lib_a-memset.o)
+                              build/src_main.c.o (memset)
+
+Discarded input sections
+
+ .text          0x0000000000000000        0x0 build/src_main.c.o
+ .data          0x0000000000000000        0x0 build/src_main.c.o
+ .bss           0x0000000000000000        0x0 build/src_main.c.o
+ .text          0x0000000000000000        0x0 build/src_delay.c.o
+ .data          0x0000000000000000        0x0 build/src_delay.c.o
+ .bss           0x0000000000000000        0x0 build/src_delay.c.o
+ .text          0x0000000000000000        0x0 build/src_system_ch32v20x.c.o
+ .data          0x0000000000000000        0x0 build/src_system_ch32v20x.c.o
+ .bss           0x0000000000000000        0x0 build/src_system_ch32v20x.c.o
+ .text.SystemCoreClockUpdate
+                0x0000000000000000       0x94 build/src_system_ch32v20x.c.o
+ .data.AHBPrescTable
+                0x0000000000000000       0x10 build/src_system_ch32v20x.c.o
+ .text          0x0000000000000000        0x0 build/src_UART_UART.c.o
+ .data          0x0000000000000000        0x0 build/src_UART_UART.c.o
+ .bss           0x0000000000000000        0x0 build/src_UART_UART.c.o
+ .text          0x0000000000000000        0x0 build/src_USB_Device_usb_desc.c.o
+ .data          0x0000000000000000        0x0 build/src_USB_Device_usb_desc.c.o
+ .bss           0x0000000000000000        0x0 build/src_USB_Device_usb_desc.c.o
+ .text          0x0000000000000000        0x0 build/src_USB_Device_ch32v20x_usbfs_device.c.o
+ .data          0x0000000000000000        0x0 build/src_USB_Device_ch32v20x_usbfs_device.c.o
+ .bss           0x0000000000000000        0x0 build/src_USB_Device_ch32v20x_usbfs_device.c.o
+ .text.USBFS_Send_Resume
+                0x0000000000000000        0x2 build/src_USB_Device_ch32v20x_usbfs_device.c.o
+ .bss.USBFS_EP2_Buf
+                0x0000000000000000       0x40 build/src_USB_Device_ch32v20x_usbfs_device.c.o
+ .text          0x0000000000000000        0x0 build/DAP_Source_DAP.c.o
+ .data          0x0000000000000000        0x0 build/DAP_Source_DAP.c.o
+ .bss           0x0000000000000000        0x0 build/DAP_Source_DAP.c.o
+ .text.Delayms  0x0000000000000000        0x2 build/DAP_Source_DAP.c.o
+ .text.DAP_ProcessVendorCommand
+                0x0000000000000000        0xc build/DAP_Source_DAP.c.o
+ .text          0x0000000000000000        0x0 build/DAP_Source_DAP_vendor.c.o
+ .data          0x0000000000000000        0x0 build/DAP_Source_DAP_vendor.c.o
+ .bss           0x0000000000000000        0x0 build/DAP_Source_DAP_vendor.c.o
+ .text          0x0000000000000000        0x0 build/DAP_Source_SW_DP.c.o
+ .data          0x0000000000000000        0x0 build/DAP_Source_SW_DP.c.o
+ .bss           0x0000000000000000        0x0 build/DAP_Source_SW_DP.c.o
+ .text          0x0000000000000000        0x0 build/vendor_Core_core_riscv.c.o
+ .data          0x0000000000000000        0x0 build/vendor_Core_core_riscv.c.o
+ .bss           0x0000000000000000        0x0 build/vendor_Core_core_riscv.c.o
+ .text.__get_MSTATUS
+                0x0000000000000000        0x6 build/vendor_Core_core_riscv.c.o
+ .text.__set_MSTATUS
+                0x0000000000000000        0x6 build/vendor_Core_core_riscv.c.o
+ .text.__get_MISA
+                0x0000000000000000        0x6 build/vendor_Core_core_riscv.c.o
+ .text.__set_MISA
+                0x0000000000000000        0x6 build/vendor_Core_core_riscv.c.o
+ .text.__get_MTVEC
+                0x0000000000000000        0x6 build/vendor_Core_core_riscv.c.o
+ .text.__set_MTVEC
+                0x0000000000000000        0x6 build/vendor_Core_core_riscv.c.o
+ .text.__get_MSCRATCH
+                0x0000000000000000        0x6 build/vendor_Core_core_riscv.c.o
+ .text.__set_MSCRATCH
+                0x0000000000000000        0x6 build/vendor_Core_core_riscv.c.o
+ .text.__get_MEPC
+                0x0000000000000000        0x6 build/vendor_Core_core_riscv.c.o
+ .text.__set_MEPC
+                0x0000000000000000        0x6 build/vendor_Core_core_riscv.c.o
+ .text.__get_MCAUSE
+                0x0000000000000000        0x6 build/vendor_Core_core_riscv.c.o
+ .text.__set_MCAUSE
+                0x0000000000000000        0x6 build/vendor_Core_core_riscv.c.o
+ .text.__get_MTVAL
+                0x0000000000000000        0x6 build/vendor_Core_core_riscv.c.o
+ .text.__set_MTVAL
+                0x0000000000000000        0x6 build/vendor_Core_core_riscv.c.o
+ .text.__get_MVENDORID
+                0x0000000000000000        0x6 build/vendor_Core_core_riscv.c.o
+ .text.__get_MARCHID
+                0x0000000000000000        0x6 build/vendor_Core_core_riscv.c.o
+ .text.__get_MIMPID
+                0x0000000000000000        0x6 build/vendor_Core_core_riscv.c.o
+ .text.__get_MHARTID
+                0x0000000000000000        0x6 build/vendor_Core_core_riscv.c.o
+ .text.__get_SP
+                0x0000000000000000        0x4 build/vendor_Core_core_riscv.c.o
+ .debug_info    0x0000000000000000      0x376 build/vendor_Core_core_riscv.c.o
+ .debug_abbrev  0x0000000000000000       0xe0 build/vendor_Core_core_riscv.c.o
+ .debug_aranges
+                0x0000000000000000       0xb0 build/vendor_Core_core_riscv.c.o
+ .debug_ranges  0x0000000000000000       0xa0 build/vendor_Core_core_riscv.c.o
+ .debug_line    0x0000000000000000      0x4a6 build/vendor_Core_core_riscv.c.o
+ .debug_str     0x0000000000000000      0x27c build/vendor_Core_core_riscv.c.o
+ .comment       0x0000000000000000       0x34 build/vendor_Core_core_riscv.c.o
+ .debug_frame   0x0000000000000000      0x140 build/vendor_Core_core_riscv.c.o
+ .text          0x0000000000000000        0x0 build/vendor_Startup_startup_ch32v20x_D6.S.o
+ .data          0x0000000000000000        0x0 build/vendor_Startup_startup_ch32v20x_D6.S.o
+ .bss           0x0000000000000000        0x0 build/vendor_Startup_startup_ch32v20x_D6.S.o
+ .text          0x0000000000000000        0x0 build/vendor_Peripheral_src_ch32v20x_rcc.c.o
+ .data          0x0000000000000000        0x0 build/vendor_Peripheral_src_ch32v20x_rcc.c.o
+ .bss           0x0000000000000000        0x0 build/vendor_Peripheral_src_ch32v20x_rcc.c.o
+ .text.RCC_DeInit
+                0x0000000000000000       0x42 build/vendor_Peripheral_src_ch32v20x_rcc.c.o
+ .text.RCC_HSEConfig
+                0x0000000000000000       0x3c build/vendor_Peripheral_src_ch32v20x_rcc.c.o
+ .text.RCC_AdjustHSICalibrationValue
+                0x0000000000000000       0x12 build/vendor_Peripheral_src_ch32v20x_rcc.c.o
+ .text.RCC_HSICmd
+                0x0000000000000000       0x14 build/vendor_Peripheral_src_ch32v20x_rcc.c.o
+ .text.RCC_PLLConfig
+                0x0000000000000000       0x16 build/vendor_Peripheral_src_ch32v20x_rcc.c.o
+ .text.RCC_PLLCmd
+                0x0000000000000000       0x24 build/vendor_Peripheral_src_ch32v20x_rcc.c.o
+ .text.RCC_SYSCLKConfig
+                0x0000000000000000        0xe build/vendor_Peripheral_src_ch32v20x_rcc.c.o
+ .text.RCC_GetSYSCLKSource
+                0x0000000000000000        0xa build/vendor_Peripheral_src_ch32v20x_rcc.c.o
+ .text.RCC_HCLKConfig
+                0x0000000000000000       0x10 build/vendor_Peripheral_src_ch32v20x_rcc.c.o
+ .text.RCC_PCLK1Config
+                0x0000000000000000       0x10 build/vendor_Peripheral_src_ch32v20x_rcc.c.o
+ .text.RCC_PCLK2Config
+                0x0000000000000000       0x16 build/vendor_Peripheral_src_ch32v20x_rcc.c.o
+ .text.RCC_ITConfig
+                0x0000000000000000       0x1a build/vendor_Peripheral_src_ch32v20x_rcc.c.o
+ .text.RCC_ADCCLKConfig
+                0x0000000000000000       0x12 build/vendor_Peripheral_src_ch32v20x_rcc.c.o
+ .text.RCC_LSEConfig
+                0x0000000000000000       0x28 build/vendor_Peripheral_src_ch32v20x_rcc.c.o
+ .text.RCC_LSICmd
+                0x0000000000000000       0x14 build/vendor_Peripheral_src_ch32v20x_rcc.c.o
+ .text.RCC_RTCCLKConfig
+                0x0000000000000000        0xc build/vendor_Peripheral_src_ch32v20x_rcc.c.o
+ .text.RCC_RTCCLKCmd
+                0x0000000000000000       0x20 build/vendor_Peripheral_src_ch32v20x_rcc.c.o
+ .text.RCC_BackupResetCmd
+                0x0000000000000000       0x20 build/vendor_Peripheral_src_ch32v20x_rcc.c.o
+ .text.RCC_ClockSecuritySystemCmd
+                0x0000000000000000       0x24 build/vendor_Peripheral_src_ch32v20x_rcc.c.o
+ .text.RCC_MCOConfig
+                0x0000000000000000        0xa build/vendor_Peripheral_src_ch32v20x_rcc.c.o
+ .text.RCC_GetFlagStatus
+                0x0000000000000000       0x2e build/vendor_Peripheral_src_ch32v20x_rcc.c.o
+ .text.RCC_WaitForHSEStartUp
+                0x0000000000000000       0x42 build/vendor_Peripheral_src_ch32v20x_rcc.c.o
+ .text.RCC_ClearFlag
+                0x0000000000000000       0x10 build/vendor_Peripheral_src_ch32v20x_rcc.c.o
+ .text.RCC_GetITStatus
+                0x0000000000000000        0xe build/vendor_Peripheral_src_ch32v20x_rcc.c.o
+ .text.RCC_ClearITPendingBit
+                0x0000000000000000        0xa build/vendor_Peripheral_src_ch32v20x_rcc.c.o
+ .text.RCC_ADCCLKADJcmd
+                0x0000000000000000       0x18 build/vendor_Peripheral_src_ch32v20x_rcc.c.o
+ .text.RCC_ETHDIVConfig
+                0x0000000000000000       0x1a build/vendor_Peripheral_src_ch32v20x_rcc.c.o
+ .text.RCC_USB5PRE_JUDGE
+                0x0000000000000000        0x4 build/vendor_Peripheral_src_ch32v20x_rcc.c.o
+ .text          0x0000000000000000        0x0 build/vendor_Peripheral_src_ch32v20x_gpio.c.o
+ .data          0x0000000000000000        0x0 build/vendor_Peripheral_src_ch32v20x_gpio.c.o
+ .bss           0x0000000000000000        0x0 build/vendor_Peripheral_src_ch32v20x_gpio.c.o
+ .text.GPIO_DeInit
+                0x0000000000000000       0x82 build/vendor_Peripheral_src_ch32v20x_gpio.c.o
+ .text.GPIO_AFIODeInit
+                0x0000000000000000       0x28 build/vendor_Peripheral_src_ch32v20x_gpio.c.o
+ .text.GPIO_StructInit
+                0x0000000000000000       0x10 build/vendor_Peripheral_src_ch32v20x_gpio.c.o
+ .text.GPIO_ReadInputDataBit
+                0x0000000000000000       0x1e build/vendor_Peripheral_src_ch32v20x_gpio.c.o
+ .text.GPIO_ReadInputData
+                0x0000000000000000       0x20 build/vendor_Peripheral_src_ch32v20x_gpio.c.o
+ .text.GPIO_ReadOutputDataBit
+                0x0000000000000000       0x1e build/vendor_Peripheral_src_ch32v20x_gpio.c.o
+ .text.GPIO_ReadOutputData
+                0x0000000000000000       0x20 build/vendor_Peripheral_src_ch32v20x_gpio.c.o
+ .text.GPIO_WriteBit
+                0x0000000000000000       0x1e build/vendor_Peripheral_src_ch32v20x_gpio.c.o
+ .text.GPIO_Write
+                0x0000000000000000       0x18 build/vendor_Peripheral_src_ch32v20x_gpio.c.o
+ .text.GPIO_PinLockConfig
+                0x0000000000000000       0x24 build/vendor_Peripheral_src_ch32v20x_gpio.c.o
+ .text.GPIO_EventOutputConfig
+                0x0000000000000000       0x18 build/vendor_Peripheral_src_ch32v20x_gpio.c.o
+ .text.GPIO_EventOutputCmd
+                0x0000000000000000       0x16 build/vendor_Peripheral_src_ch32v20x_gpio.c.o
+ .text.GPIO_EXTILineConfig
+                0x0000000000000000       0x2c build/vendor_Peripheral_src_ch32v20x_gpio.c.o
+ .text.GPIO_ETH_MediaInterfaceConfig
+                0x0000000000000000       0x24 build/vendor_Peripheral_src_ch32v20x_gpio.c.o
+ .text.GPIO_IPD_Unused
+                0x0000000000000000      0x326 build/vendor_Peripheral_src_ch32v20x_gpio.c.o
+ .text          0x0000000000000000        0x0 build/vendor_Peripheral_src_ch32v20x_misc.c.o
+ .data          0x0000000000000000        0x0 build/vendor_Peripheral_src_ch32v20x_misc.c.o
+ .bss           0x0000000000000000        0x0 build/vendor_Peripheral_src_ch32v20x_misc.c.o
+ .text.NVIC_PriorityGroupConfig
+                0x0000000000000000        0xa build/vendor_Peripheral_src_ch32v20x_misc.c.o
+ .text.NVIC_Init
+                0x0000000000000000       0x6e build/vendor_Peripheral_src_ch32v20x_misc.c.o
+ .sbss.NVIC_Priority_Group
+                0x0000000000000000        0x4 build/vendor_Peripheral_src_ch32v20x_misc.c.o
+ .debug_info    0x0000000000000000      0x5b9 build/vendor_Peripheral_src_ch32v20x_misc.c.o
+ .debug_abbrev  0x0000000000000000      0x1dc build/vendor_Peripheral_src_ch32v20x_misc.c.o
+ .debug_loc     0x0000000000000000       0x47 build/vendor_Peripheral_src_ch32v20x_misc.c.o
+ .debug_aranges
+                0x0000000000000000       0x28 build/vendor_Peripheral_src_ch32v20x_misc.c.o
+ .debug_ranges  0x0000000000000000       0x30 build/vendor_Peripheral_src_ch32v20x_misc.c.o
+ .debug_line    0x0000000000000000      0x323 build/vendor_Peripheral_src_ch32v20x_misc.c.o
+ .debug_str     0x0000000000000000      0x674 build/vendor_Peripheral_src_ch32v20x_misc.c.o
+ .comment       0x0000000000000000       0x34 build/vendor_Peripheral_src_ch32v20x_misc.c.o
+ .debug_frame   0x0000000000000000       0x30 build/vendor_Peripheral_src_ch32v20x_misc.c.o
+ .text          0x0000000000000000        0x0 build/vendor_Peripheral_src_ch32v20x_dma.c.o
+ .data          0x0000000000000000        0x0 build/vendor_Peripheral_src_ch32v20x_dma.c.o
+ .bss           0x0000000000000000        0x0 build/vendor_Peripheral_src_ch32v20x_dma.c.o
+ .text.DMA_StructInit
+                0x0000000000000000       0x2e build/vendor_Peripheral_src_ch32v20x_dma.c.o
+ .text.DMA_ITConfig
+                0x0000000000000000       0x12 build/vendor_Peripheral_src_ch32v20x_dma.c.o
+ .text.DMA_SetCurrDataCounter
+                0x0000000000000000        0x4 build/vendor_Peripheral_src_ch32v20x_dma.c.o
+ .text.DMA_GetCurrDataCounter
+                0x0000000000000000        0x8 build/vendor_Peripheral_src_ch32v20x_dma.c.o
+ .text.DMA_GetFlagStatus
+                0x0000000000000000        0xe build/vendor_Peripheral_src_ch32v20x_dma.c.o
+ .text.DMA_ClearFlag
+                0x0000000000000000        0x8 build/vendor_Peripheral_src_ch32v20x_dma.c.o
+ .text.DMA_GetITStatus
+                0x0000000000000000       0x18 build/vendor_Peripheral_src_ch32v20x_dma.c.o
+ .text.DMA_ClearITPendingBit
+                0x0000000000000000        0x8 build/vendor_Peripheral_src_ch32v20x_dma.c.o
+ .text          0x0000000000000000        0x0 build/vendor_Peripheral_src_ch32v20x_usart.c.o
+ .data          0x0000000000000000        0x0 build/vendor_Peripheral_src_ch32v20x_usart.c.o
+ .bss           0x0000000000000000        0x0 build/vendor_Peripheral_src_ch32v20x_usart.c.o
+ .text.USART_DeInit
+                0x0000000000000000       0x9e build/vendor_Peripheral_src_ch32v20x_usart.c.o
+ .text.USART_StructInit
+                0x0000000000000000       0x18 build/vendor_Peripheral_src_ch32v20x_usart.c.o
+ .text.USART_ClockInit
+                0x0000000000000000       0x2a build/vendor_Peripheral_src_ch32v20x_usart.c.o
+ .text.USART_ClockStructInit
+                0x0000000000000000       0x12 build/vendor_Peripheral_src_ch32v20x_usart.c.o
+ .text.USART_ITConfig
+                0x0000000000000000       0x36 build/vendor_Peripheral_src_ch32v20x_usart.c.o
+ .text.USART_SetAddress
+                0x0000000000000000       0x1e build/vendor_Peripheral_src_ch32v20x_usart.c.o
+ .text.USART_WakeUpConfig
+                0x0000000000000000       0x1c build/vendor_Peripheral_src_ch32v20x_usart.c.o
+ .text.USART_ReceiverWakeUpCmd
+                0x0000000000000000       0x1c build/vendor_Peripheral_src_ch32v20x_usart.c.o
+ .text.USART_LINBreakDetectLengthConfig
+                0x0000000000000000       0x20 build/vendor_Peripheral_src_ch32v20x_usart.c.o
+ .text.USART_LINCmd
+                0x0000000000000000       0x1c build/vendor_Peripheral_src_ch32v20x_usart.c.o
+ .text.USART_SendData
+                0x0000000000000000        0xa build/vendor_Peripheral_src_ch32v20x_usart.c.o
+ .text.USART_ReceiveData
+                0x0000000000000000        0xa build/vendor_Peripheral_src_ch32v20x_usart.c.o
+ .text.USART_SendBreak
+                0x0000000000000000        0xe build/vendor_Peripheral_src_ch32v20x_usart.c.o
+ .text.USART_SetGuardTime
+                0x0000000000000000       0x1a build/vendor_Peripheral_src_ch32v20x_usart.c.o
+ .text.USART_SetPrescaler
+                0x0000000000000000       0x20 build/vendor_Peripheral_src_ch32v20x_usart.c.o
+ .text.USART_SmartCardCmd
+                0x0000000000000000       0x1e build/vendor_Peripheral_src_ch32v20x_usart.c.o
+ .text.USART_SmartCardNACKCmd
+                0x0000000000000000       0x1c build/vendor_Peripheral_src_ch32v20x_usart.c.o
+ .text.USART_HalfDuplexCmd
+                0x0000000000000000       0x1c build/vendor_Peripheral_src_ch32v20x_usart.c.o
+ .text.USART_IrDAConfig
+                0x0000000000000000       0x1e build/vendor_Peripheral_src_ch32v20x_usart.c.o
+ .text.USART_IrDACmd
+                0x0000000000000000       0x1c build/vendor_Peripheral_src_ch32v20x_usart.c.o
+ .text.USART_GetFlagStatus
+                0x0000000000000000        0xc build/vendor_Peripheral_src_ch32v20x_usart.c.o
+ .text.USART_GetITStatus
+                0x0000000000000000       0x44 build/vendor_Peripheral_src_ch32v20x_usart.c.o
+ .text.USART_ClearITPendingBit
+                0x0000000000000000       0x16 build/vendor_Peripheral_src_ch32v20x_usart.c.o
+ .text          0x0000000000000000        0x0 build/vendor_Peripheral_src_ch32v20x_tim.c.o
+ .data          0x0000000000000000        0x0 build/vendor_Peripheral_src_ch32v20x_tim.c.o
+ .bss           0x0000000000000000        0x0 build/vendor_Peripheral_src_ch32v20x_tim.c.o
+ .text.TI1_Config
+                0x0000000000000000       0x42 build/vendor_Peripheral_src_ch32v20x_tim.c.o
+ .text.TI2_Config
+                0x0000000000000000       0x4e build/vendor_Peripheral_src_ch32v20x_tim.c.o
+ .text.TIM_OC1Init
+                0x0000000000000000       0x88 build/vendor_Peripheral_src_ch32v20x_tim.c.o
+ .text.TIM_OC2Init
+                0x0000000000000000       0xb4 build/vendor_Peripheral_src_ch32v20x_tim.c.o
+ .text.TIM_OC3Init
+                0x0000000000000000       0xb2 build/vendor_Peripheral_src_ch32v20x_tim.c.o
+ .text.TIM_OC4Init
+                0x0000000000000000       0x82 build/vendor_Peripheral_src_ch32v20x_tim.c.o
+ .text.TIM_BDTRConfig
+                0x0000000000000000       0x2e build/vendor_Peripheral_src_ch32v20x_tim.c.o
+ .text.TIM_TimeBaseStructInit
+                0x0000000000000000       0x18 build/vendor_Peripheral_src_ch32v20x_tim.c.o
+ .text.TIM_OCStructInit
+                0x0000000000000000       0x22 build/vendor_Peripheral_src_ch32v20x_tim.c.o
+ .text.TIM_ICStructInit
+                0x0000000000000000       0x18 build/vendor_Peripheral_src_ch32v20x_tim.c.o
+ .text.TIM_BDTRStructInit
+                0x0000000000000000       0x1e build/vendor_Peripheral_src_ch32v20x_tim.c.o
+ .text.TIM_CtrlPWMOutputs
+                0x0000000000000000       0x16 build/vendor_Peripheral_src_ch32v20x_tim.c.o
+ .text.TIM_GenerateEvent
+                0x0000000000000000        0x6 build/vendor_Peripheral_src_ch32v20x_tim.c.o
+ .text.TIM_DMAConfig
+                0x0000000000000000        0x8 build/vendor_Peripheral_src_ch32v20x_tim.c.o
+ .text.TIM_DMACmd
+                0x0000000000000000       0x18 build/vendor_Peripheral_src_ch32v20x_tim.c.o
+ .text.TIM_InternalClockConfig
+                0x0000000000000000       0x14 build/vendor_Peripheral_src_ch32v20x_tim.c.o
+ .text.TIM_ITRxExternalClockConfig
+                0x0000000000000000       0x20 build/vendor_Peripheral_src_ch32v20x_tim.c.o
+ .text.TIM_TIxExternalClockConfig
+                0x0000000000000000       0x50 build/vendor_Peripheral_src_ch32v20x_tim.c.o
+ .text.TIM_ETRConfig
+                0x0000000000000000       0x1a build/vendor_Peripheral_src_ch32v20x_tim.c.o
+ .text.TIM_ETRClockMode1Config
+                0x0000000000000000       0x2e build/vendor_Peripheral_src_ch32v20x_tim.c.o
+ .text.TIM_ETRClockMode2Config
+                0x0000000000000000       0x26 build/vendor_Peripheral_src_ch32v20x_tim.c.o
+ .text.TIM_PrescalerConfig
+                0x0000000000000000        0xa build/vendor_Peripheral_src_ch32v20x_tim.c.o
+ .text.TIM_CounterModeConfig
+                0x0000000000000000       0x14 build/vendor_Peripheral_src_ch32v20x_tim.c.o
+ .text.TIM_SelectInputTrigger
+                0x0000000000000000       0x14 build/vendor_Peripheral_src_ch32v20x_tim.c.o
+ .text.TIM_EncoderInterfaceConfig
+                0x0000000000000000       0x46 build/vendor_Peripheral_src_ch32v20x_tim.c.o
+ .text.TIM_ForcedOC1Config
+                0x0000000000000000       0x14 build/vendor_Peripheral_src_ch32v20x_tim.c.o
+ .text.TIM_ForcedOC2Config
+                0x0000000000000000       0x18 build/vendor_Peripheral_src_ch32v20x_tim.c.o
+ .text.TIM_ForcedOC3Config
+                0x0000000000000000       0x14 build/vendor_Peripheral_src_ch32v20x_tim.c.o
+ .text.TIM_ForcedOC4Config
+                0x0000000000000000       0x18 build/vendor_Peripheral_src_ch32v20x_tim.c.o
+ .text.TIM_ARRPreloadConfig
+                0x0000000000000000       0x1e build/vendor_Peripheral_src_ch32v20x_tim.c.o
+ .text.TIM_SelectCOM
+                0x0000000000000000       0x1c build/vendor_Peripheral_src_ch32v20x_tim.c.o
+ .text.TIM_SelectCCDMA
+                0x0000000000000000       0x1c build/vendor_Peripheral_src_ch32v20x_tim.c.o
+ .text.TIM_CCPreloadControl
+                0x0000000000000000       0x1c build/vendor_Peripheral_src_ch32v20x_tim.c.o
+ .text.TIM_OC1PreloadConfig
+                0x0000000000000000       0x12 build/vendor_Peripheral_src_ch32v20x_tim.c.o
+ .text.TIM_OC2PreloadConfig
+                0x0000000000000000       0x1a build/vendor_Peripheral_src_ch32v20x_tim.c.o
+ .text.TIM_OC3PreloadConfig
+                0x0000000000000000       0x12 build/vendor_Peripheral_src_ch32v20x_tim.c.o
+ .text.TIM_OC4PreloadConfig
+                0x0000000000000000       0x1a build/vendor_Peripheral_src_ch32v20x_tim.c.o
+ .text.TIM_OC1FastConfig
+                0x0000000000000000       0x12 build/vendor_Peripheral_src_ch32v20x_tim.c.o
+ .text.TIM_OC2FastConfig
+                0x0000000000000000       0x1a build/vendor_Peripheral_src_ch32v20x_tim.c.o
+ .text.TIM_OC3FastConfig
+                0x0000000000000000       0x12 build/vendor_Peripheral_src_ch32v20x_tim.c.o
+ .text.TIM_OC4FastConfig
+                0x0000000000000000       0x1a build/vendor_Peripheral_src_ch32v20x_tim.c.o
+ .text.TIM_ClearOC1Ref
+                0x0000000000000000       0x14 build/vendor_Peripheral_src_ch32v20x_tim.c.o
+ .text.TIM_ClearOC2Ref
+                0x0000000000000000       0x16 build/vendor_Peripheral_src_ch32v20x_tim.c.o
+ .text.TIM_ClearOC3Ref
+                0x0000000000000000       0x14 build/vendor_Peripheral_src_ch32v20x_tim.c.o
+ .text.TIM_ClearOC4Ref
+                0x0000000000000000       0x16 build/vendor_Peripheral_src_ch32v20x_tim.c.o
+ .text.TIM_OC1PolarityConfig
+                0x0000000000000000       0x12 build/vendor_Peripheral_src_ch32v20x_tim.c.o
+ .text.TIM_OC1NPolarityConfig
+                0x0000000000000000       0x12 build/vendor_Peripheral_src_ch32v20x_tim.c.o
+ .text.TIM_OC2PolarityConfig
+                0x0000000000000000       0x1a build/vendor_Peripheral_src_ch32v20x_tim.c.o
+ .text.TIM_OC2NPolarityConfig
+                0x0000000000000000       0x1a build/vendor_Peripheral_src_ch32v20x_tim.c.o
+ .text.TIM_OC3PolarityConfig
+                0x0000000000000000       0x1a build/vendor_Peripheral_src_ch32v20x_tim.c.o
+ .text.TIM_OC3NPolarityConfig
+                0x0000000000000000       0x1a build/vendor_Peripheral_src_ch32v20x_tim.c.o
+ .text.TIM_OC4PolarityConfig
+                0x0000000000000000       0x18 build/vendor_Peripheral_src_ch32v20x_tim.c.o
+ .text.TIM_CCxCmd
+                0x0000000000000000       0x24 build/vendor_Peripheral_src_ch32v20x_tim.c.o
+ .text.TIM_CCxNCmd
+                0x0000000000000000       0x24 build/vendor_Peripheral_src_ch32v20x_tim.c.o
+ .text.TIM_SelectOCxM
+                0x0000000000000000       0x50 build/vendor_Peripheral_src_ch32v20x_tim.c.o
+ .text.TIM_UpdateDisableConfig
+                0x0000000000000000       0x1c build/vendor_Peripheral_src_ch32v20x_tim.c.o
+ .text.TIM_UpdateRequestConfig
+                0x0000000000000000       0x1c build/vendor_Peripheral_src_ch32v20x_tim.c.o
+ .text.TIM_SelectHallSensor
+                0x0000000000000000       0x1e build/vendor_Peripheral_src_ch32v20x_tim.c.o
+ .text.TIM_SelectOnePulseMode
+                0x0000000000000000       0x1e build/vendor_Peripheral_src_ch32v20x_tim.c.o
+ .text.TIM_SelectOutputTrigger
+                0x0000000000000000       0x20 build/vendor_Peripheral_src_ch32v20x_tim.c.o
+ .text.TIM_SelectSlaveMode
+                0x0000000000000000       0x1e build/vendor_Peripheral_src_ch32v20x_tim.c.o
+ .text.TIM_SelectMasterSlaveMode
+                0x0000000000000000       0x20 build/vendor_Peripheral_src_ch32v20x_tim.c.o
+ .text.TIM_SetCounter
+                0x0000000000000000        0x6 build/vendor_Peripheral_src_ch32v20x_tim.c.o
+ .text.TIM_SetAutoreload
+                0x0000000000000000        0x6 build/vendor_Peripheral_src_ch32v20x_tim.c.o
+ .text.TIM_SetCompare1
+                0x0000000000000000        0x6 build/vendor_Peripheral_src_ch32v20x_tim.c.o
+ .text.TIM_SetCompare2
+                0x0000000000000000        0x6 build/vendor_Peripheral_src_ch32v20x_tim.c.o
+ .text.TIM_SetCompare3
+                0x0000000000000000        0x6 build/vendor_Peripheral_src_ch32v20x_tim.c.o
+ .text.TIM_SetCompare4
+                0x0000000000000000        0x6 build/vendor_Peripheral_src_ch32v20x_tim.c.o
+ .text.TIM_SetIC1Prescaler
+                0x0000000000000000       0x1e build/vendor_Peripheral_src_ch32v20x_tim.c.o
+ .text.TIM_SetIC2Prescaler
+                0x0000000000000000       0x22 build/vendor_Peripheral_src_ch32v20x_tim.c.o
+ .text.TIM_PWMIConfig
+                0x0000000000000000       0xa6 build/vendor_Peripheral_src_ch32v20x_tim.c.o
+ .text.TIM_SetIC3Prescaler
+                0x0000000000000000       0x1e build/vendor_Peripheral_src_ch32v20x_tim.c.o
+ .text.TIM_SetIC4Prescaler
+                0x0000000000000000       0x22 build/vendor_Peripheral_src_ch32v20x_tim.c.o
+ .text.TIM_ICInit
+                0x0000000000000000      0x118 build/vendor_Peripheral_src_ch32v20x_tim.c.o
+ .text.TIM_SetClockDivision
+                0x0000000000000000       0x20 build/vendor_Peripheral_src_ch32v20x_tim.c.o
+ .text.TIM_GetCapture1
+                0x0000000000000000        0x6 build/vendor_Peripheral_src_ch32v20x_tim.c.o
+ .text.TIM_GetCapture2
+                0x0000000000000000        0x6 build/vendor_Peripheral_src_ch32v20x_tim.c.o
+ .text.TIM_GetCapture3
+                0x0000000000000000        0x6 build/vendor_Peripheral_src_ch32v20x_tim.c.o
+ .text.TIM_GetCapture4
+                0x0000000000000000        0x6 build/vendor_Peripheral_src_ch32v20x_tim.c.o
+ .text.TIM_GetCounter
+                0x0000000000000000        0x6 build/vendor_Peripheral_src_ch32v20x_tim.c.o
+ .text.TIM_GetPrescaler
+                0x0000000000000000        0x6 build/vendor_Peripheral_src_ch32v20x_tim.c.o
+ .text.TIM_GetFlagStatus
+                0x0000000000000000        0xc build/vendor_Peripheral_src_ch32v20x_tim.c.o
+ .text.TIM_GetITStatus
+                0x0000000000000000       0x1c build/vendor_Peripheral_src_ch32v20x_tim.c.o
+ .text.TIM_ClearITPendingBit
+                0x0000000000000000        0xe build/vendor_Peripheral_src_ch32v20x_tim.c.o
+ .text          0x0000000000000000        0x0 build/vendor_Peripheral_src_ch32v20x_flash.c.o
+ .data          0x0000000000000000        0x0 build/vendor_Peripheral_src_ch32v20x_flash.c.o
+ .bss           0x0000000000000000        0x0 build/vendor_Peripheral_src_ch32v20x_flash.c.o
+ .text.ROM_ERASE
+                0x0000000000000000       0xa0 build/vendor_Peripheral_src_ch32v20x_flash.c.o
+ .text.FLASH_Unlock
+                0x0000000000000000       0x1a build/vendor_Peripheral_src_ch32v20x_flash.c.o
+ .text.FLASH_UnlockBank1
+                0x0000000000000000       0x18 build/vendor_Peripheral_src_ch32v20x_flash.c.o
+ .text.FLASH_Lock
+                0x0000000000000000        0xe build/vendor_Peripheral_src_ch32v20x_flash.c.o
+ .text.FLASH_LockBank1
+                0x0000000000000000       0x18 build/vendor_Peripheral_src_ch32v20x_flash.c.o
+ .text.FLASH_GetUserOptionByte
+                0x0000000000000000        0xa build/vendor_Peripheral_src_ch32v20x_flash.c.o
+ .text.FLASH_GetWriteProtectionOptionByte
+                0x0000000000000000        0x8 build/vendor_Peripheral_src_ch32v20x_flash.c.o
+ .text.FLASH_GetReadOutProtectionStatus
+                0x0000000000000000        0xc build/vendor_Peripheral_src_ch32v20x_flash.c.o
+ .text.FLASH_ITConfig
+                0x0000000000000000       0x1e build/vendor_Peripheral_src_ch32v20x_flash.c.o
+ .text.FLASH_GetFlagStatus
+                0x0000000000000000       0x1e build/vendor_Peripheral_src_ch32v20x_flash.c.o
+ .text.FLASH_ClearFlag
+                0x0000000000000000        0x8 build/vendor_Peripheral_src_ch32v20x_flash.c.o
+ .text.FLASH_GetStatus
+                0x0000000000000000       0x18 build/vendor_Peripheral_src_ch32v20x_flash.c.o
+ .text.FLASH_GetBank1Status
+                0x0000000000000000       0x18 build/vendor_Peripheral_src_ch32v20x_flash.c.o
+ .text.FLASH_WaitForLastOperation
+                0x0000000000000000       0x34 build/vendor_Peripheral_src_ch32v20x_flash.c.o
+ .text.FLASH_ErasePage
+                0x0000000000000000       0x4c build/vendor_Peripheral_src_ch32v20x_flash.c.o
+ .text.FLASH_EraseAllPages
+                0x0000000000000000       0x56 build/vendor_Peripheral_src_ch32v20x_flash.c.o
+ .text.FLASH_EraseAllBank1Pages
+                0x0000000000000000       0x18 build/vendor_Peripheral_src_ch32v20x_flash.c.o
+ .text.FLASH_EraseOptionBytes
+                0x0000000000000000       0xf0 build/vendor_Peripheral_src_ch32v20x_flash.c.o
+ .text.FLASH_ProgramWord
+                0x0000000000000000       0x70 build/vendor_Peripheral_src_ch32v20x_flash.c.o
+ .text.FLASH_ProgramHalfWord
+                0x0000000000000000       0x4e build/vendor_Peripheral_src_ch32v20x_flash.c.o
+ .text.FLASH_ProgramOptionByteData
+                0x0000000000000000      0x11c build/vendor_Peripheral_src_ch32v20x_flash.c.o
+ .text.FLASH_EnableWriteProtection
+                0x0000000000000000      0x124 build/vendor_Peripheral_src_ch32v20x_flash.c.o
+ .text.FLASH_ReadOutProtection
+                0x0000000000000000      0x10a build/vendor_Peripheral_src_ch32v20x_flash.c.o
+ .text.FLASH_UserOptionByteConfig
+                0x0000000000000000      0x112 build/vendor_Peripheral_src_ch32v20x_flash.c.o
+ .text.FLASH_WaitForLastBank1Operation
+                0x0000000000000000       0x18 build/vendor_Peripheral_src_ch32v20x_flash.c.o
+ .text.FLASH_Unlock_Fast
+                0x0000000000000000       0x1e build/vendor_Peripheral_src_ch32v20x_flash.c.o
+ .text.FLASH_Lock_Fast
+                0x0000000000000000        0xe build/vendor_Peripheral_src_ch32v20x_flash.c.o
+ .text.FLASH_ErasePage_Fast
+                0x0000000000000000       0x2e build/vendor_Peripheral_src_ch32v20x_flash.c.o
+ .text.FLASH_EraseBlock_32K_Fast
+                0x0000000000000000       0x30 build/vendor_Peripheral_src_ch32v20x_flash.c.o
+ .text.FLASH_ProgramPage_Fast
+                0x0000000000000000       0x64 build/vendor_Peripheral_src_ch32v20x_flash.c.o
+ .text.FLASH_Access_Clock_Cfg
+                0x0000000000000000       0x18 build/vendor_Peripheral_src_ch32v20x_flash.c.o
+ .text.FLASH_Enhance_Mode
+                0x0000000000000000       0x2e build/vendor_Peripheral_src_ch32v20x_flash.c.o
+ .text.FLASH_GetMACAddress
+                0x0000000000000000       0x32 build/vendor_Peripheral_src_ch32v20x_flash.c.o
+ .text.FLASH_ROM_ERASE
+                0x0000000000000000      0x1a4 build/vendor_Peripheral_src_ch32v20x_flash.c.o
+ .text.FLASH_ROM_WRITE
+                0x0000000000000000       0xce build/vendor_Peripheral_src_ch32v20x_flash.c.o
+ .debug_info    0x0000000000000000      0xd53 build/vendor_Peripheral_src_ch32v20x_flash.c.o
+ .debug_abbrev  0x0000000000000000      0x377 build/vendor_Peripheral_src_ch32v20x_flash.c.o
+ .debug_loc     0x0000000000000000      0xce8 build/vendor_Peripheral_src_ch32v20x_flash.c.o
+ .debug_aranges
+                0x0000000000000000      0x110 build/vendor_Peripheral_src_ch32v20x_flash.c.o
+ .debug_ranges  0x0000000000000000      0x118 build/vendor_Peripheral_src_ch32v20x_flash.c.o
+ .debug_line    0x0000000000000000     0x24a0 build/vendor_Peripheral_src_ch32v20x_flash.c.o
+ .debug_str     0x0000000000000000      0x715 build/vendor_Peripheral_src_ch32v20x_flash.c.o
+ .comment       0x0000000000000000       0x34 build/vendor_Peripheral_src_ch32v20x_flash.c.o
+ .debug_frame   0x0000000000000000      0x380 build/vendor_Peripheral_src_ch32v20x_flash.c.o
+ .text          0x0000000000000000        0x0 c:/mounriver/mounriver_studio2/resources/app/resources/win32/components/wch/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/rv32imac/ilp32\libgcc.a(_divdi3.o)
+ .data          0x0000000000000000        0x0 c:/mounriver/mounriver_studio2/resources/app/resources/win32/components/wch/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/rv32imac/ilp32\libgcc.a(_divdi3.o)
+ .bss           0x0000000000000000        0x0 c:/mounriver/mounriver_studio2/resources/app/resources/win32/components/wch/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/rv32imac/ilp32\libgcc.a(_divdi3.o)
+ .text.__divdi3
+                0x0000000000000000      0x3d8 c:/mounriver/mounriver_studio2/resources/app/resources/win32/components/wch/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/rv32imac/ilp32\libgcc.a(_divdi3.o)
+ .eh_frame      0x0000000000000000       0x28 c:/mounriver/mounriver_studio2/resources/app/resources/win32/components/wch/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/rv32imac/ilp32\libgcc.a(_divdi3.o)
+ .text          0x0000000000000000        0x0 c:/mounriver/mounriver_studio2/resources/app/resources/win32/components/wch/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/rv32imac/ilp32\libgcc.a(_udivdi3.o)
+ .data          0x0000000000000000        0x0 c:/mounriver/mounriver_studio2/resources/app/resources/win32/components/wch/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/rv32imac/ilp32\libgcc.a(_udivdi3.o)
+ .bss           0x0000000000000000        0x0 c:/mounriver/mounriver_studio2/resources/app/resources/win32/components/wch/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/rv32imac/ilp32\libgcc.a(_udivdi3.o)
+ .eh_frame      0x0000000000000000       0x28 c:/mounriver/mounriver_studio2/resources/app/resources/win32/components/wch/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/rv32imac/ilp32\libgcc.a(_udivdi3.o)
+ .data          0x0000000000000000        0x0 c:/mounriver/mounriver_studio2/resources/app/resources/win32/components/wch/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/rv32imac/ilp32\libgcc.a(save-restore.o)
+ .bss           0x0000000000000000        0x0 c:/mounriver/mounriver_studio2/resources/app/resources/win32/components/wch/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/rv32imac/ilp32\libgcc.a(save-restore.o)
+ .eh_frame      0x0000000000000000       0xf8 c:/mounriver/mounriver_studio2/resources/app/resources/win32/components/wch/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/rv32imac/ilp32\libgcc.a(save-restore.o)
+ .text          0x0000000000000000        0x0 c:/mounriver/mounriver_studio2/resources/app/resources/win32/components/wch/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/rv32imac/ilp32\libgcc.a(_clz.o)
+ .data          0x0000000000000000        0x0 c:/mounriver/mounriver_studio2/resources/app/resources/win32/components/wch/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/rv32imac/ilp32\libgcc.a(_clz.o)
+ .bss           0x0000000000000000        0x0 c:/mounriver/mounriver_studio2/resources/app/resources/win32/components/wch/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/rv32imac/ilp32\libgcc.a(_clz.o)
+ .text          0x0000000000000000        0x0 c:/mounriver/mounriver_studio2/resources/app/resources/win32/components/wch/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib/rv32imac/ilp32\libg_nano.a(lib_a-memcpy.o)
+ .data          0x0000000000000000        0x0 c:/mounriver/mounriver_studio2/resources/app/resources/win32/components/wch/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib/rv32imac/ilp32\libg_nano.a(lib_a-memcpy.o)
+ .bss           0x0000000000000000        0x0 c:/mounriver/mounriver_studio2/resources/app/resources/win32/components/wch/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib/rv32imac/ilp32\libg_nano.a(lib_a-memcpy.o)
+ .data          0x0000000000000000        0x0 c:/mounriver/mounriver_studio2/resources/app/resources/win32/components/wch/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib/rv32imac/ilp32\libg_nano.a(lib_a-memset.o)
+ .bss           0x0000000000000000        0x0 c:/mounriver/mounriver_studio2/resources/app/resources/win32/components/wch/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib/rv32imac/ilp32\libg_nano.a(lib_a-memset.o)
+
+Memory Configuration
+
+Name             Origin             Length             Attributes
+FLASH            0x0000000000000000 0x0000000000010000 xr
+RAM              0x0000000020000000 0x0000000000005000 xrw
+*default*        0x0000000000000000 0xffffffffffffffff
+
+Linker script and memory map
+
+LOAD build/src_main.c.o
+LOAD build/src_delay.c.o
+LOAD build/src_system_ch32v20x.c.o
+LOAD build/src_UART_UART.c.o
+LOAD build/src_USB_Device_usb_desc.c.o
+LOAD build/src_USB_Device_ch32v20x_usbfs_device.c.o
+LOAD build/DAP_Source_DAP.c.o
+LOAD build/DAP_Source_DAP_vendor.c.o
+LOAD build/DAP_Source_SW_DP.c.o
+LOAD build/vendor_Core_core_riscv.c.o
+LOAD build/vendor_Startup_startup_ch32v20x_D6.S.o
+LOAD build/vendor_Peripheral_src_ch32v20x_rcc.c.o
+LOAD build/vendor_Peripheral_src_ch32v20x_gpio.c.o
+LOAD build/vendor_Peripheral_src_ch32v20x_misc.c.o
+LOAD build/vendor_Peripheral_src_ch32v20x_dma.c.o
+LOAD build/vendor_Peripheral_src_ch32v20x_usart.c.o
+LOAD build/vendor_Peripheral_src_ch32v20x_tim.c.o
+LOAD build/vendor_Peripheral_src_ch32v20x_flash.c.o
+LOAD c:/mounriver/mounriver_studio2/resources/app/resources/win32/components/wch/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/rv32imac/ilp32\libgcc.a
+LOAD c:/mounriver/mounriver_studio2/resources/app/resources/win32/components/wch/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib/rv32imac/ilp32\libg_nano.a
+LOAD c:/mounriver/mounriver_studio2/resources/app/resources/win32/components/wch/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib/rv32imac/ilp32\libc_nano.a
+LOAD c:/mounriver/mounriver_studio2/resources/app/resources/win32/components/wch/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/rv32imac/ilp32\libgcc.a
+START GROUP
+LOAD c:/mounriver/mounriver_studio2/resources/app/resources/win32/components/wch/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/rv32imac/ilp32\libgcc.a
+LOAD c:/mounriver/mounriver_studio2/resources/app/resources/win32/components/wch/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib/rv32imac/ilp32\libc_nano.a
+LOAD c:/mounriver/mounriver_studio2/resources/app/resources/win32/components/wch/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib/rv32imac/ilp32\libnosys.a
+END GROUP
+START GROUP
+LOAD c:/mounriver/mounriver_studio2/resources/app/resources/win32/components/wch/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/rv32imac/ilp32\libgcc.a
+LOAD c:/mounriver/mounriver_studio2/resources/app/resources/win32/components/wch/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib/rv32imac/ilp32\libc_nano.a
+LOAD c:/mounriver/mounriver_studio2/resources/app/resources/win32/components/wch/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib/rv32imac/ilp32\libnosys.a
+END GROUP
+                0x0000000000001000                __stack_size = 0x1000
+                [!provide]                        PROVIDE (_stack_size = __stack_size)
+
+.init           0x0000000000000000        0x4
+                0x0000000000000000                _sinit = .
+                0x0000000000000000                . = ALIGN (0x4)
+ *(SORT_NONE(.init))
+ .init          0x0000000000000000        0x4 build/vendor_Startup_startup_ch32v20x_D6.S.o
+                0x0000000000000000                _start
+                0x0000000000000004                . = ALIGN (0x4)
+                0x0000000000000004                _einit = .
+
+.vector         0x0000000000000004       0xfc
+ *(.vector)
+ .vector        0x0000000000000004       0xfc build/vendor_Startup_startup_ch32v20x_D6.S.o
+                0x0000000000000100                . = ALIGN (0x40)
+
+.text           0x0000000000000100     0x3788
+                0x0000000000000100                . = ALIGN (0x4)
+ *(.text)
+ .text          0x0000000000000100       0x60 c:/mounriver/mounriver_studio2/resources/app/resources/win32/components/wch/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/rv32imac/ilp32\libgcc.a(save-restore.o)
+                0x0000000000000100                __riscv_save_12
+                0x0000000000000108                __riscv_save_9
+                0x0000000000000108                __riscv_save_11
+                0x0000000000000108                __riscv_save_10
+                0x0000000000000108                __riscv_save_8
+                0x0000000000000116                __riscv_save_4
+                0x0000000000000116                __riscv_save_6
+                0x0000000000000116                __riscv_save_5
+                0x0000000000000116                __riscv_save_7
+                0x0000000000000130                __riscv_save_3
+                0x0000000000000130                __riscv_save_2
+                0x0000000000000130                __riscv_save_1
+                0x0000000000000130                __riscv_save_0
+                0x000000000000013c                __riscv_restore_12
+                0x0000000000000140                __riscv_restore_11
+                0x0000000000000140                __riscv_restore_9
+                0x0000000000000140                __riscv_restore_10
+                0x0000000000000140                __riscv_restore_8
+                0x000000000000014a                __riscv_restore_5
+                0x000000000000014a                __riscv_restore_7
+                0x000000000000014a                __riscv_restore_6
+                0x000000000000014a                __riscv_restore_4
+                0x0000000000000154                __riscv_restore_3
+                0x0000000000000154                __riscv_restore_0
+                0x0000000000000154                __riscv_restore_2
+                0x0000000000000154                __riscv_restore_1
+ .text          0x0000000000000160       0xa8 c:/mounriver/mounriver_studio2/resources/app/resources/win32/components/wch/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib/rv32imac/ilp32\libg_nano.a(lib_a-memset.o)
+                0x0000000000000160                memset
+ *(.text.*)
+ .text.startup.main
+                0x0000000000000208       0xbc build/src_main.c.o
+                0x0000000000000208                main
+ .text.TIM2_IRQHandler
+                0x00000000000002c4       0x48 build/src_main.c.o
+                0x00000000000002c4                TIM2_IRQHandler
+ .text.Delay_Us
+                0x000000000000030c       0x3c build/src_delay.c.o
+                0x000000000000030c                Delay_Us
+ .text.Delay_Ms
+                0x0000000000000348       0x18 build/src_delay.c.o
+                0x0000000000000348                Delay_Ms
+ .text.SystemInit
+                0x0000000000000360       0xa8 build/src_system_ch32v20x.c.o
+                0x0000000000000360                SystemInit
+ .text.RCC_Configuration
+                0x0000000000000408       0x2a build/src_UART_UART.c.o
+                0x0000000000000408                RCC_Configuration
+ .text.TIM2_Init
+                0x0000000000000432       0x72 build/src_UART_UART.c.o
+                0x0000000000000432                TIM2_Init
+ .text.UART2_CfgInit
+                0x00000000000004a4       0xfc build/src_UART_UART.c.o
+                0x00000000000004a4                UART2_CfgInit
+ .text.UART2_ParaInit
+                0x00000000000005a0       0x90 build/src_UART_UART.c.o
+                0x00000000000005a0                UART2_ParaInit
+ .text.UART2_DMAInit
+                0x0000000000000630       0xa8 build/src_UART_UART.c.o
+                0x0000000000000630                UART2_DMAInit
+ .text.UART2_Init
+                0x00000000000006d8       0x74 build/src_UART_UART.c.o
+                0x00000000000006d8                UART2_Init
+ .text.UART2_USB_Init
+                0x000000000000074c       0x54 build/src_UART_UART.c.o
+                0x000000000000074c                UART2_USB_Init
+ .text.UART2_DataTx_Deal
+                0x00000000000007a0      0x1aa build/src_UART_UART.c.o
+                0x00000000000007a0                UART2_DataTx_Deal
+ .text.UART2_DataRx_Deal
+                0x000000000000094a      0x1f2 build/src_UART_UART.c.o
+                0x000000000000094a                UART2_DataRx_Deal
+ .text.USB_Serial_Init
+                0x0000000000000b3c       0x5c build/src_USB_Device_usb_desc.c.o
+                0x0000000000000b3c                USB_Serial_Init
+ .text.USBFS_RCC_Init
+                0x0000000000000b98       0x54 build/src_USB_Device_ch32v20x_usbfs_device.c.o
+                0x0000000000000b98                USBFS_RCC_Init
+ .text.USBFS_Device_Endp_Init
+                0x0000000000000bec       0x86 build/src_USB_Device_ch32v20x_usbfs_device.c.o
+                0x0000000000000bec                USBFS_Device_Endp_Init
+ .text.USBFS_Device_Init
+                0x0000000000000c72       0x5e build/src_USB_Device_ch32v20x_usbfs_device.c.o
+                0x0000000000000c72                USBFS_Device_Init
+ .text.USBFS_Endp_DataUp
+                0x0000000000000cd0       0xf6 build/src_USB_Device_ch32v20x_usbfs_device.c.o
+                0x0000000000000cd0                USBFS_Endp_DataUp
+ .text.USBFS_IRQHandler
+                0x0000000000000dc6      0xa56 build/src_USB_Device_ch32v20x_usbfs_device.c.o
+                0x0000000000000dc6                USBFS_IRQHandler
+ .text.PORT_OFF
+                0x000000000000181c       0x48 build/DAP_Source_DAP.c.o
+ .text.DAP_ProcessCommand
+                0x0000000000001864      0xa28 build/DAP_Source_DAP.c.o
+                0x0000000000001864                DAP_ProcessCommand
+ .text.DAP_ExecuteCommand
+                0x000000000000228c       0x5c build/DAP_Source_DAP.c.o
+                0x000000000000228c                DAP_ExecuteCommand
+ .text.DAP_Setup
+                0x00000000000022e8       0xa0 build/DAP_Source_DAP.c.o
+                0x00000000000022e8                DAP_Setup
+ .text.DAP_ProcessVendorCommand
+                0x0000000000002388        0xe build/DAP_Source_DAP_vendor.c.o
+                0x0000000000002388                DAP_ProcessVendorCommand
+ .text.SWJ_Sequence
+                0x0000000000002396       0x42 build/DAP_Source_SW_DP.c.o
+                0x0000000000002396                SWJ_Sequence
+ .text.SWD_Sequence
+                0x00000000000023d8       0x80 build/DAP_Source_SW_DP.c.o
+                0x00000000000023d8                SWD_Sequence
+ .text.SWD_Transfer
+                0x0000000000002458      0x606 build/DAP_Source_SW_DP.c.o
+                0x0000000000002458                SWD_Transfer
+ .text.vector_handler
+                0x0000000000002a5e        0x2 build/vendor_Startup_startup_ch32v20x_D6.S.o
+                0x0000000000002a5e                EXTI2_IRQHandler
+                0x0000000000002a5e                TIM1_CC_IRQHandler
+                0x0000000000002a5e                HardFault_Handler
+                0x0000000000002a5e                SysTick_Handler
+                0x0000000000002a5e                PVD_IRQHandler
+                0x0000000000002a5e                NMI_Handler
+                0x0000000000002a5e                EXTI3_IRQHandler
+                0x0000000000002a5e                EXTI0_IRQHandler
+                0x0000000000002a5e                I2C2_EV_IRQHandler
+                0x0000000000002a5e                ADC1_2_IRQHandler
+                0x0000000000002a5e                Break_Point_Handler
+                0x0000000000002a5e                SPI1_IRQHandler
+                0x0000000000002a5e                TAMPER_IRQHandler
+                0x0000000000002a5e                Ecall_M_Mode_Handler
+                0x0000000000002a5e                DMA1_Channel4_IRQHandler
+                0x0000000000002a5e                USART3_IRQHandler
+                0x0000000000002a5e                RTC_IRQHandler
+                0x0000000000002a5e                DMA1_Channel7_IRQHandler
+                0x0000000000002a5e                CAN1_RX1_IRQHandler
+                0x0000000000002a5e                TIM4_IRQHandler
+                0x0000000000002a5e                I2C1_EV_IRQHandler
+                0x0000000000002a5e                DMA1_Channel6_IRQHandler
+                0x0000000000002a5e                UART4_IRQHandler
+                0x0000000000002a5e                TIM3_IRQHandler
+                0x0000000000002a5e                RCC_IRQHandler
+                0x0000000000002a5e                TIM1_TRG_COM_IRQHandler
+                0x0000000000002a5e                DMA1_Channel1_IRQHandler
+                0x0000000000002a5e                EXTI15_10_IRQHandler
+                0x0000000000002a5e                DMA1_Channel8_IRQHandler
+                0x0000000000002a5e                EXTI9_5_IRQHandler
+                0x0000000000002a5e                SPI2_IRQHandler
+                0x0000000000002a5e                DMA1_Channel5_IRQHandler
+                0x0000000000002a5e                EXTI4_IRQHandler
+                0x0000000000002a5e                USB_LP_CAN1_RX0_IRQHandler
+                0x0000000000002a5e                USB_HP_CAN1_TX_IRQHandler
+                0x0000000000002a5e                DMA1_Channel3_IRQHandler
+                0x0000000000002a5e                TIM1_UP_IRQHandler
+                0x0000000000002a5e                WWDG_IRQHandler
+                0x0000000000002a5e                Ecall_U_Mode_Handler
+                0x0000000000002a5e                SW_Handler
+                0x0000000000002a5e                TIM1_BRK_IRQHandler
+                0x0000000000002a5e                EXTI1_IRQHandler
+                0x0000000000002a5e                RTCAlarm_IRQHandler
+                0x0000000000002a5e                USART2_IRQHandler
+                0x0000000000002a5e                I2C2_ER_IRQHandler
+                0x0000000000002a5e                DMA1_Channel2_IRQHandler
+                0x0000000000002a5e                CAN1_SCE_IRQHandler
+                0x0000000000002a5e                FLASH_IRQHandler
+                0x0000000000002a5e                USBFSWakeUp_IRQHandler
+                0x0000000000002a5e                USART1_IRQHandler
+                0x0000000000002a5e                I2C1_ER_IRQHandler
+                0x0000000000002a5e                USBWakeUp_IRQHandler
+ .text.handle_reset
+                0x0000000000002a60       0x86 build/vendor_Startup_startup_ch32v20x_D6.S.o
+                0x0000000000002a60                handle_reset
+ .text.RCC_USBCLKConfig
+                0x0000000000002ae6       0x1a build/vendor_Peripheral_src_ch32v20x_rcc.c.o
+                0x0000000000002ae6                RCC_USBCLKConfig
+ .text.RCC_GetClocksFreq
+                0x0000000000002b00       0xc6 build/vendor_Peripheral_src_ch32v20x_rcc.c.o
+                0x0000000000002b00                RCC_GetClocksFreq
+ .text.RCC_AHBPeriphClockCmd
+                0x0000000000002bc6       0x1e build/vendor_Peripheral_src_ch32v20x_rcc.c.o
+                0x0000000000002bc6                RCC_AHBPeriphClockCmd
+ .text.RCC_APB2PeriphClockCmd
+                0x0000000000002be4       0x1e build/vendor_Peripheral_src_ch32v20x_rcc.c.o
+                0x0000000000002be4                RCC_APB2PeriphClockCmd
+ .text.RCC_APB1PeriphClockCmd
+                0x0000000000002c02       0x1e build/vendor_Peripheral_src_ch32v20x_rcc.c.o
+                0x0000000000002c02                RCC_APB1PeriphClockCmd
+ .text.RCC_APB2PeriphResetCmd
+                0x0000000000002c20       0x1e build/vendor_Peripheral_src_ch32v20x_rcc.c.o
+                0x0000000000002c20                RCC_APB2PeriphResetCmd
+ .text.RCC_APB1PeriphResetCmd
+                0x0000000000002c3e       0x1e build/vendor_Peripheral_src_ch32v20x_rcc.c.o
+                0x0000000000002c3e                RCC_APB1PeriphResetCmd
+ .text.GPIO_Init
+                0x0000000000002c5c       0xf8 build/vendor_Peripheral_src_ch32v20x_gpio.c.o
+                0x0000000000002c5c                GPIO_Init
+ .text.GPIO_SetBits
+                0x0000000000002d54       0x14 build/vendor_Peripheral_src_ch32v20x_gpio.c.o
+                0x0000000000002d54                GPIO_SetBits
+ .text.GPIO_ResetBits
+                0x0000000000002d68       0x14 build/vendor_Peripheral_src_ch32v20x_gpio.c.o
+                0x0000000000002d68                GPIO_ResetBits
+ .text.GPIO_PinRemapConfig
+                0x0000000000002d7c       0xf2 build/vendor_Peripheral_src_ch32v20x_gpio.c.o
+                0x0000000000002d7c                GPIO_PinRemapConfig
+ .text.DMA_DeInit
+                0x0000000000002e6e       0x9c build/vendor_Peripheral_src_ch32v20x_dma.c.o
+                0x0000000000002e6e                DMA_DeInit
+ .text.DMA_Init
+                0x0000000000002f0a       0x38 build/vendor_Peripheral_src_ch32v20x_dma.c.o
+                0x0000000000002f0a                DMA_Init
+ .text.DMA_Cmd  0x0000000000002f42       0x14 build/vendor_Peripheral_src_ch32v20x_dma.c.o
+                0x0000000000002f42                DMA_Cmd
+ .text.USART_Init
+                0x0000000000002f56       0xbe build/vendor_Peripheral_src_ch32v20x_usart.c.o
+                0x0000000000002f56                USART_Init
+ .text.USART_Cmd
+                0x0000000000003014       0x1c build/vendor_Peripheral_src_ch32v20x_usart.c.o
+                0x0000000000003014                USART_Cmd
+ .text.USART_DMACmd
+                0x0000000000003030       0x16 build/vendor_Peripheral_src_ch32v20x_usart.c.o
+                0x0000000000003030                USART_DMACmd
+ .text.USART_ClearFlag
+                0x0000000000003046        0xe build/vendor_Peripheral_src_ch32v20x_usart.c.o
+                0x0000000000003046                USART_ClearFlag
+ .text.TIM_DeInit
+                0x0000000000003054       0x8a build/vendor_Peripheral_src_ch32v20x_tim.c.o
+                0x0000000000003054                TIM_DeInit
+ .text.TIM_TimeBaseInit
+                0x00000000000030de       0x78 build/vendor_Peripheral_src_ch32v20x_tim.c.o
+                0x00000000000030de                TIM_TimeBaseInit
+ .text.TIM_Cmd  0x0000000000003156       0x1c build/vendor_Peripheral_src_ch32v20x_tim.c.o
+                0x0000000000003156                TIM_Cmd
+ .text.TIM_ITConfig
+                0x0000000000003172       0x16 build/vendor_Peripheral_src_ch32v20x_tim.c.o
+                0x0000000000003172                TIM_ITConfig
+ .text.TIM_ClearFlag
+                0x0000000000003188        0xe build/vendor_Peripheral_src_ch32v20x_tim.c.o
+                0x0000000000003188                TIM_ClearFlag
+ .text.__udivdi3
+                0x0000000000003196      0x398 c:/mounriver/mounriver_studio2/resources/app/resources/win32/components/wch/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/rv32imac/ilp32\libgcc.a(_udivdi3.o)
+                0x0000000000003196                __udivdi3
+ .text.memcpy   0x000000000000352e       0xb6 c:/mounriver/mounriver_studio2/resources/app/resources/win32/components/wch/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib/rv32imac/ilp32\libg_nano.a(lib_a-memcpy.o)
+                0x000000000000352e                memcpy
+ *(.rodata)
+ *(.rodata*)
+ *fill*         0x00000000000035e4        0x0 
+ .rodata.MyCfgDescr
+                0x00000000000035e4       0x6b build/src_USB_Device_usb_desc.c.o
+                0x00000000000035e4                MyCfgDescr
+ *fill*         0x000000000000364f        0x1 
+ .rodata.MyDevDescr
+                0x0000000000003650       0x12 build/src_USB_Device_usb_desc.c.o
+                0x0000000000003650                MyDevDescr
+ *fill*         0x0000000000003662        0x2 
+ .rodata.MyHIDReportDesc
+                0x0000000000003664       0x22 build/src_USB_Device_usb_desc.c.o
+                0x0000000000003664                MyHIDReportDesc
+ *fill*         0x0000000000003686        0x2 
+ .rodata.MyManuInfo
+                0x0000000000003688        0xe build/src_USB_Device_usb_desc.c.o
+                0x0000000000003688                MyManuInfo
+ *fill*         0x0000000000003696        0x2 
+ .rodata.MyProdInfo
+                0x0000000000003698       0x2c build/src_USB_Device_usb_desc.c.o
+                0x0000000000003698                MyProdInfo
+ .rodata.USB_Serial_Init.str1.4
+                0x00000000000036c4       0x11 build/src_USB_Device_usb_desc.c.o
+ *fill*         0x00000000000036d5        0x3 
+ .rodata.USBFS_IRQHandler
+                0x00000000000036d8       0x30 build/src_USB_Device_ch32v20x_usbfs_device.c.o
+ .rodata.DAP_ProcessCommand
+                0x0000000000003708       0x78 build/DAP_Source_DAP.c.o
+ .rodata.DAP_ProcessCommand.str1.4
+                0x0000000000003780        0x8 build/DAP_Source_DAP.c.o
+                                          0x5 (size before relaxing)
+ .rodata.__clz_tab
+                0x0000000000003788      0x100 c:/mounriver/mounriver_studio2/resources/app/resources/win32/components/wch/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/rv32imac/ilp32\libgcc.a(_clz.o)
+                0x0000000000003788                __clz_tab
+ *(.glue_7)
+ *(.glue_7t)
+ *(.gnu.linkonce.t.*)
+                0x0000000000003888                . = ALIGN (0x4)
+
+.rela.dyn       0x0000000000003888        0x0
+ .rela.init     0x0000000000003888        0x0 build/src_main.c.o
+ .rela.vector   0x0000000000003888        0x0 build/src_main.c.o
+ .rela.text.handle_reset
+                0x0000000000003888        0x0 build/src_main.c.o
+
+.fini           0x0000000000003888        0x0
+ *(SORT_NONE(.fini))
+                0x0000000000003888                . = ALIGN (0x4)
+                [!provide]                        PROVIDE (_etext = .)
+                [!provide]                        PROVIDE (_eitcm = .)
+
+.preinit_array  0x0000000000003888        0x0
+                [!provide]                        PROVIDE (__preinit_array_start = .)
+ *(.preinit_array)
+                [!provide]                        PROVIDE (__preinit_array_end = .)
+
+.init_array     0x0000000000003888        0x0
+                [!provide]                        PROVIDE (__init_array_start = .)
+ *(SORT_BY_INIT_PRIORITY(.init_array.*) SORT_BY_INIT_PRIORITY(.ctors.*))
+ *(.init_array EXCLUDE_FILE(*crtend?.o *crtend.o *crtbegin?.o *crtbegin.o) .ctors)
+                [!provide]                        PROVIDE (__init_array_end = .)
+
+.fini_array     0x0000000000003888        0x0
+                [!provide]                        PROVIDE (__fini_array_start = .)
+ *(SORT_BY_INIT_PRIORITY(.fini_array.*) SORT_BY_INIT_PRIORITY(.dtors.*))
+ *(.fini_array EXCLUDE_FILE(*crtend?.o *crtend.o *crtbegin?.o *crtbegin.o) .dtors)
+                [!provide]                        PROVIDE (__fini_array_end = .)
+
+.ctors
+ *crtbegin.o(.ctors)
+ *crtbegin?.o(.ctors)
+ *(EXCLUDE_FILE(*crtend?.o *crtend.o) .ctors)
+ *(SORT_BY_NAME(.ctors.*))
+ *(.ctors)
+
+.dtors
+ *crtbegin.o(.dtors)
+ *crtbegin?.o(.dtors)
+ *(EXCLUDE_FILE(*crtend?.o *crtend.o) .dtors)
+ *(SORT_BY_NAME(.dtors.*))
+ *(.dtors)
+
+.dalign         0x0000000020000000        0x0 load address 0x0000000000003888
+                0x0000000020000000                . = ALIGN (0x4)
+                0x0000000020000000                PROVIDE (_data_vma = .)
+
+.dlalign        0x0000000000003888        0x0
+                0x0000000000003888                . = ALIGN (0x4)
+                0x0000000000003888                PROVIDE (_data_lma = .)
+
+.data           0x0000000020000000       0x60 load address 0x0000000000003888
+ *(.gnu.linkonce.r.*)
+ *(.data .data.*)
+ .data.MySerNumInfo
+                0x0000000020000000       0x32 build/src_USB_Device_usb_desc.c.o
+                0x0000000020000000                MySerNumInfo
+ *fill*         0x0000000020000032        0x2 
+ .data.APBAHBPrescTable
+                0x0000000020000034       0x10 build/vendor_Peripheral_src_ch32v20x_rcc.c.o
+ *(.gnu.linkonce.d.*)
+                0x0000000020000048                . = ALIGN (0x8)
+ *fill*         0x0000000020000044        0x4 
+                0x0000000020000848                PROVIDE (__global_pointer$ = (. + 0x800))
+ *(.sdata .sdata.*)
+ .sdata.SystemCoreClock
+                0x0000000020000048        0x4 build/src_system_ch32v20x.c.o
+                0x0000000020000048                SystemCoreClock
+ .sdata.ADCPrescTable
+                0x000000002000004c        0x4 build/vendor_Peripheral_src_ch32v20x_rcc.c.o
+ *(.sdata2.*)
+ .sdata2.MyLangDescr
+                0x0000000020000050        0x4 build/src_USB_Device_usb_desc.c.o
+                0x0000000020000050                MyLangDescr
+ .sdata2.DAP_FW_Ver
+                0x0000000020000054        0x6 build/DAP_Source_DAP.c.o
+ *(.gnu.linkonce.s.*)
+                0x0000000020000060                . = ALIGN (0x8)
+ *fill*         0x000000002000005a        0x6 
+ *(.srodata.cst16)
+ *(.srodata.cst8)
+ *(.srodata.cst4)
+ *(.srodata.cst2)
+ *(.srodata .srodata.*)
+                0x0000000020000060                . = ALIGN (0x4)
+                0x0000000020000060                PROVIDE (_edata = .)
+
+.bss            0x0000000020000060      0xe94 load address 0x00000000000038e8
+                0x0000000020000060                . = ALIGN (0x4)
+                0x0000000020000060                PROVIDE (_sbss = .)
+ *(.sbss*)
+ .sbss.UARTx_Rx_DMACurCount
+                0x0000000020000060        0x4 build/src_UART_UART.c.o
+                0x0000000020000060                UARTx_Rx_DMACurCount
+ .sbss.UARTx_Rx_DMALastCount
+                0x0000000020000064        0x4 build/src_UART_UART.c.o
+                0x0000000020000064                UARTx_Rx_DMALastCount
+ .sbss.Hid_Report_Ptr
+                0x0000000020000068        0x2 build/src_USB_Device_ch32v20x_usbfs_device.c.o
+                0x0000000020000068                Hid_Report_Ptr
+ .sbss.USBFS_DevAddr
+                0x000000002000006a        0x1 build/src_USB_Device_ch32v20x_usbfs_device.c.o
+                0x000000002000006a                USBFS_DevAddr
+ .sbss.USBFS_DevConfig
+                0x000000002000006b        0x1 build/src_USB_Device_ch32v20x_usbfs_device.c.o
+                0x000000002000006b                USBFS_DevConfig
+ .sbss.USBFS_DevEnumStatus
+                0x000000002000006c        0x1 build/src_USB_Device_ch32v20x_usbfs_device.c.o
+                0x000000002000006c                USBFS_DevEnumStatus
+ .sbss.USBFS_DevSleepStatus
+                0x000000002000006d        0x1 build/src_USB_Device_ch32v20x_usbfs_device.c.o
+                0x000000002000006d                USBFS_DevSleepStatus
+ *fill*         0x000000002000006e        0x2 
+ .sbss.USBFS_Endp_Busy
+                0x0000000020000070        0x8 build/src_USB_Device_ch32v20x_usbfs_device.c.o
+                0x0000000020000070                USBFS_Endp_Busy
+ .sbss.USBFS_HidIdle
+                0x0000000020000078        0x1 build/src_USB_Device_ch32v20x_usbfs_device.c.o
+                0x0000000020000078                USBFS_HidIdle
+ .sbss.USBFS_HidProtocol
+                0x0000000020000079        0x1 build/src_USB_Device_ch32v20x_usbfs_device.c.o
+                0x0000000020000079                USBFS_HidProtocol
+ .sbss.USBFS_SetupReqCode
+                0x000000002000007a        0x1 build/src_USB_Device_ch32v20x_usbfs_device.c.o
+                0x000000002000007a                USBFS_SetupReqCode
+ *fill*         0x000000002000007b        0x1 
+ .sbss.USBFS_SetupReqIndex
+                0x000000002000007c        0x2 build/src_USB_Device_ch32v20x_usbfs_device.c.o
+                0x000000002000007c                USBFS_SetupReqIndex
+ .sbss.USBFS_SetupReqLen
+                0x000000002000007e        0x2 build/src_USB_Device_ch32v20x_usbfs_device.c.o
+                0x000000002000007e                USBFS_SetupReqLen
+ .sbss.USBFS_SetupReqType
+                0x0000000020000080        0x1 build/src_USB_Device_ch32v20x_usbfs_device.c.o
+                0x0000000020000080                USBFS_SetupReqType
+ *fill*         0x0000000020000081        0x1 
+ .sbss.USBFS_SetupReqValue
+                0x0000000020000082        0x2 build/src_USB_Device_ch32v20x_usbfs_device.c.o
+                0x0000000020000082                USBFS_SetupReqValue
+ .sbss.dap_rx_ready
+                0x0000000020000084        0x1 build/src_USB_Device_ch32v20x_usbfs_device.c.o
+                0x0000000020000084                dap_rx_ready
+ *fill*         0x0000000020000085        0x3 
+ .sbss.pUSBFS_Descr
+                0x0000000020000088        0x4 build/src_USB_Device_ch32v20x_usbfs_device.c.o
+                0x0000000020000088                pUSBFS_Descr
+ .sbss.DAP_TransferAbort
+                0x000000002000008c        0x1 build/DAP_Source_DAP.c.o
+                0x000000002000008c                DAP_TransferAbort
+ .sbss.MCU_Version
+                0x000000002000008d        0x1 build/vendor_Peripheral_src_ch32v20x_gpio.c.o
+                0x000000002000008d                MCU_Version
+ *(.gnu.linkonce.sb.*)
+ *(.bss*)
+ *fill*         0x000000002000008e        0x2 
+ .bss.response  0x0000000020000090       0x40 build/src_main.c.o
+ .bss.UART2_Rx_Buf
+                0x00000000200000d0      0x800 build/src_UART_UART.c.o
+                0x00000000200000d0                UART2_Rx_Buf
+ .bss.UART2_Tx_Buf
+                0x00000000200008d0      0x400 build/src_UART_UART.c.o
+                0x00000000200008d0                UART2_Tx_Buf
+ .bss.Uart      0x0000000020000cd0       0x46 build/src_UART_UART.c.o
+                0x0000000020000cd0                Uart
+ *fill*         0x0000000020000d16        0x2 
+ .bss.HID_Report_Buffer
+                0x0000000020000d18       0x40 build/src_USB_Device_ch32v20x_usbfs_device.c.o
+                0x0000000020000d18                HID_Report_Buffer
+ .bss.USBFS_EP0_Buf
+                0x0000000020000d58       0x40 build/src_USB_Device_ch32v20x_usbfs_device.c.o
+                0x0000000020000d58                USBFS_EP0_Buf
+ .bss.USBFS_EP1_Buf
+                0x0000000020000d98       0x40 build/src_USB_Device_ch32v20x_usbfs_device.c.o
+                0x0000000020000d98                USBFS_EP1_Buf
+ .bss.USBFS_EP3_Buf
+                0x0000000020000dd8       0x40 build/src_USB_Device_ch32v20x_usbfs_device.c.o
+                0x0000000020000dd8                USBFS_EP3_Buf
+ .bss.USBFS_EP4_Buf
+                0x0000000020000e18       0x80 build/src_USB_Device_ch32v20x_usbfs_device.c.o
+                0x0000000020000e18                USBFS_EP4_Buf
+ .bss.dap_request
+                0x0000000020000e98       0x40 build/src_USB_Device_ch32v20x_usbfs_device.c.o
+                0x0000000020000e98                dap_request
+ .bss.DAP_Data  0x0000000020000ed8       0x1c build/DAP_Source_DAP.c.o
+                0x0000000020000ed8                DAP_Data
+ *(.gnu.linkonce.b.*)
+ *(COMMON*)
+                0x0000000020000ef4                . = ALIGN (0x4)
+                0x0000000020000ef4                PROVIDE (_ebss = .)
+                [!provide]                        PROVIDE (_end = _ebss)
+                [!provide]                        PROVIDE (end = .)
+
+.stack          0x0000000020004000     0x1000
+                [!provide]                        PROVIDE (_heap_end = .)
+                0x0000000020004000                . = ALIGN (0x4)
+                [!provide]                        PROVIDE (_susrstack = .)
+                0x0000000020005000                . = (. + __stack_size)
+ *fill*         0x0000000020004000     0x1000 
+                0x0000000020005000                PROVIDE (_eusrstack = .)
+OUTPUT(build/ELOBoard-CMSIS-DAP.elf elf32-littleriscv)
+
+.debug_info     0x0000000000000000     0xe998
+ .debug_info    0x0000000000000000     0x1974 build/src_main.c.o
+ .debug_info    0x0000000000001974      0x101 build/src_delay.c.o
+ .debug_info    0x0000000000001a75      0x28d build/src_system_ch32v20x.c.o
+ .debug_info    0x0000000000001d02     0x2309 build/src_UART_UART.c.o
+ .debug_info    0x000000000000400b      0x239 build/src_USB_Device_usb_desc.c.o
+ .debug_info    0x0000000000004244     0x1bc4 build/src_USB_Device_ch32v20x_usbfs_device.c.o
+ .debug_info    0x0000000000005e08     0x2165 build/DAP_Source_DAP.c.o
+ .debug_info    0x0000000000007f6d      0xaea build/DAP_Source_DAP_vendor.c.o
+ .debug_info    0x0000000000008a57     0x1996 build/DAP_Source_SW_DP.c.o
+ .debug_info    0x000000000000a3ed       0x22 build/vendor_Startup_startup_ch32v20x_D6.S.o
+ .debug_info    0x000000000000a40f      0x9c5 build/vendor_Peripheral_src_ch32v20x_rcc.c.o
+ .debug_info    0x000000000000add4      0xa87 build/vendor_Peripheral_src_ch32v20x_gpio.c.o
+ .debug_info    0x000000000000b85b      0x473 build/vendor_Peripheral_src_ch32v20x_dma.c.o
+ .debug_info    0x000000000000bcce      0xaae build/vendor_Peripheral_src_ch32v20x_usart.c.o
+ .debug_info    0x000000000000c77c     0x221c build/vendor_Peripheral_src_ch32v20x_tim.c.o
+
+.debug_abbrev   0x0000000000000000     0x250b
+ .debug_abbrev  0x0000000000000000      0x34d build/src_main.c.o
+ .debug_abbrev  0x000000000000034d       0xc9 build/src_delay.c.o
+ .debug_abbrev  0x0000000000000416      0x18f build/src_system_ch32v20x.c.o
+ .debug_abbrev  0x00000000000005a5      0x437 build/src_UART_UART.c.o
+ .debug_abbrev  0x00000000000009dc      0x109 build/src_USB_Device_usb_desc.c.o
+ .debug_abbrev  0x0000000000000ae5      0x3f5 build/src_USB_Device_ch32v20x_usbfs_device.c.o
+ .debug_abbrev  0x0000000000000eda      0x4ca build/DAP_Source_DAP.c.o
+ .debug_abbrev  0x00000000000013a4      0x1fc build/DAP_Source_DAP_vendor.c.o
+ .debug_abbrev  0x00000000000015a0      0x370 build/DAP_Source_SW_DP.c.o
+ .debug_abbrev  0x0000000000001910       0x12 build/vendor_Startup_startup_ch32v20x_D6.S.o
+ .debug_abbrev  0x0000000000001922      0x273 build/vendor_Peripheral_src_ch32v20x_rcc.c.o
+ .debug_abbrev  0x0000000000001b95      0x24c build/vendor_Peripheral_src_ch32v20x_gpio.c.o
+ .debug_abbrev  0x0000000000001de1      0x1f1 build/vendor_Peripheral_src_ch32v20x_dma.c.o
+ .debug_abbrev  0x0000000000001fd2      0x21d build/vendor_Peripheral_src_ch32v20x_usart.c.o
+ .debug_abbrev  0x00000000000021ef      0x31c build/vendor_Peripheral_src_ch32v20x_tim.c.o
+
+.debug_loc      0x0000000000000000     0x63d5
+ .debug_loc     0x0000000000000000       0x15 build/src_main.c.o
+ .debug_loc     0x0000000000000015       0x49 build/src_delay.c.o
+ .debug_loc     0x000000000000005e       0xac build/src_system_ch32v20x.c.o
+ .debug_loc     0x000000000000010a      0x398 build/src_UART_UART.c.o
+ .debug_loc     0x00000000000004a2       0x28 build/src_USB_Device_usb_desc.c.o
+ .debug_loc     0x00000000000004ca      0x533 build/src_USB_Device_ch32v20x_usbfs_device.c.o
+ .debug_loc     0x00000000000009fd     0x1917 build/DAP_Source_DAP.c.o
+ .debug_loc     0x0000000000002314       0x51 build/DAP_Source_DAP_vendor.c.o
+ .debug_loc     0x0000000000002365      0xf88 build/DAP_Source_SW_DP.c.o
+ .debug_loc     0x00000000000032ed      0x797 build/vendor_Peripheral_src_ch32v20x_rcc.c.o
+ .debug_loc     0x0000000000003a84      0x8a8 build/vendor_Peripheral_src_ch32v20x_gpio.c.o
+ .debug_loc     0x000000000000432c      0x155 build/vendor_Peripheral_src_ch32v20x_dma.c.o
+ .debug_loc     0x0000000000004481      0x746 build/vendor_Peripheral_src_ch32v20x_usart.c.o
+ .debug_loc     0x0000000000004bc7     0x180e build/vendor_Peripheral_src_ch32v20x_tim.c.o
+
+.debug_aranges  0x0000000000000000      0x808
+ .debug_aranges
+                0x0000000000000000       0x28 build/src_main.c.o
+ .debug_aranges
+                0x0000000000000028       0x28 build/src_delay.c.o
+ .debug_aranges
+                0x0000000000000050       0x28 build/src_system_ch32v20x.c.o
+ .debug_aranges
+                0x0000000000000078       0x60 build/src_UART_UART.c.o
+ .debug_aranges
+                0x00000000000000d8       0x20 build/src_USB_Device_usb_desc.c.o
+ .debug_aranges
+                0x00000000000000f8       0x48 build/src_USB_Device_ch32v20x_usbfs_device.c.o
+ .debug_aranges
+                0x0000000000000140       0x48 build/DAP_Source_DAP.c.o
+ .debug_aranges
+                0x0000000000000188       0x20 build/DAP_Source_DAP_vendor.c.o
+ .debug_aranges
+                0x00000000000001a8       0x30 build/DAP_Source_SW_DP.c.o
+ .debug_aranges
+                0x00000000000001d8       0x30 build/vendor_Startup_startup_ch32v20x_D6.S.o
+ .debug_aranges
+                0x0000000000000208      0x130 build/vendor_Peripheral_src_ch32v20x_rcc.c.o
+ .debug_aranges
+                0x0000000000000338       0xb0 build/vendor_Peripheral_src_ch32v20x_gpio.c.o
+ .debug_aranges
+                0x00000000000003e8       0x60 build/vendor_Peripheral_src_ch32v20x_dma.c.o
+ .debug_aranges
+                0x0000000000000448       0xf0 build/vendor_Peripheral_src_ch32v20x_usart.c.o
+ .debug_aranges
+                0x0000000000000538      0x2d0 build/vendor_Peripheral_src_ch32v20x_tim.c.o
+
+.debug_ranges   0x0000000000000000     0x13f0
+ .debug_ranges  0x0000000000000000       0x30 build/src_main.c.o
+ .debug_ranges  0x0000000000000030       0x40 build/src_delay.c.o
+ .debug_ranges  0x0000000000000070       0x18 build/src_system_ch32v20x.c.o
+ .debug_ranges  0x0000000000000088       0x68 build/src_UART_UART.c.o
+ .debug_ranges  0x00000000000000f0       0x40 build/src_USB_Device_usb_desc.c.o
+ .debug_ranges  0x0000000000000130       0x50 build/src_USB_Device_ch32v20x_usbfs_device.c.o
+ .debug_ranges  0x0000000000000180      0x398 build/DAP_Source_DAP.c.o
+ .debug_ranges  0x0000000000000518       0x10 build/DAP_Source_DAP_vendor.c.o
+ .debug_ranges  0x0000000000000528      0x8f0 build/DAP_Source_SW_DP.c.o
+ .debug_ranges  0x0000000000000e18       0x28 build/vendor_Startup_startup_ch32v20x_D6.S.o
+ .debug_ranges  0x0000000000000e40      0x120 build/vendor_Peripheral_src_ch32v20x_rcc.c.o
+ .debug_ranges  0x0000000000000f60       0xa0 build/vendor_Peripheral_src_ch32v20x_gpio.c.o
+ .debug_ranges  0x0000000000001000       0x50 build/vendor_Peripheral_src_ch32v20x_dma.c.o
+ .debug_ranges  0x0000000000001050       0xe0 build/vendor_Peripheral_src_ch32v20x_usart.c.o
+ .debug_ranges  0x0000000000001130      0x2c0 build/vendor_Peripheral_src_ch32v20x_tim.c.o
+
+.debug_line     0x0000000000000000    0x101fa
+ .debug_line    0x0000000000000000      0x4f9 build/src_main.c.o
+ .debug_line    0x00000000000004f9      0x28f build/src_delay.c.o
+ .debug_line    0x0000000000000788      0x4e5 build/src_system_ch32v20x.c.o
+ .debug_line    0x0000000000000c6d     0x1535 build/src_UART_UART.c.o
+ .debug_line    0x00000000000021a2      0x27c build/src_USB_Device_usb_desc.c.o
+ .debug_line    0x000000000000241e     0x1e73 build/src_USB_Device_ch32v20x_usbfs_device.c.o
+ .debug_line    0x0000000000004291     0x269b build/DAP_Source_DAP.c.o
+ .debug_line    0x000000000000692c      0x2a8 build/DAP_Source_DAP_vendor.c.o
+ .debug_line    0x0000000000006bd4     0x2b6b build/DAP_Source_SW_DP.c.o
+ .debug_line    0x000000000000973f      0x125 build/vendor_Startup_startup_ch32v20x_D6.S.o
+ .debug_line    0x0000000000009864     0x10d2 build/vendor_Peripheral_src_ch32v20x_rcc.c.o
+ .debug_line    0x000000000000a936     0x155f build/vendor_Peripheral_src_ch32v20x_gpio.c.o
+ .debug_line    0x000000000000be95      0x6f6 build/vendor_Peripheral_src_ch32v20x_dma.c.o
+ .debug_line    0x000000000000c58b      0xde1 build/vendor_Peripheral_src_ch32v20x_usart.c.o
+ .debug_line    0x000000000000d36c     0x2e8e build/vendor_Peripheral_src_ch32v20x_tim.c.o
+
+.debug_str      0x0000000000000000     0x32a2
+ .debug_str     0x0000000000000000     0x104e build/src_main.c.o
+                                       0x110a (size before relaxing)
+ .debug_str     0x000000000000104e       0x15 build/src_delay.c.o
+                                        0x192 (size before relaxing)
+ .debug_str     0x0000000000001063       0xef build/src_system_ch32v20x.c.o
+                                        0x28e (size before relaxing)
+ .debug_str     0x0000000000001152      0x4cc build/src_UART_UART.c.o
+                                       0x14b6 (size before relaxing)
+ .debug_str     0x000000000000161e       0x36 build/src_USB_Device_usb_desc.c.o
+                                        0x22d (size before relaxing)
+ .debug_str     0x0000000000001654      0x2fc build/src_USB_Device_ch32v20x_usbfs_device.c.o
+                                       0x1260 (size before relaxing)
+ .debug_str     0x0000000000001950      0x4e3 build/DAP_Source_DAP.c.o
+                                        0xd04 (size before relaxing)
+ .debug_str     0x0000000000001e33       0x18 build/DAP_Source_DAP_vendor.c.o
+                                        0x677 (size before relaxing)
+ .debug_str     0x0000000000001e4b       0x69 build/DAP_Source_SW_DP.c.o
+                                        0x7a8 (size before relaxing)
+ .debug_str     0x0000000000001eb4       0x31 build/vendor_Startup_startup_ch32v20x_D6.S.o
+                                         0x5e (size before relaxing)
+ .debug_str     0x0000000000001ee5      0x372 build/vendor_Peripheral_src_ch32v20x_rcc.c.o
+                                        0x6c4 (size before relaxing)
+ .debug_str     0x0000000000002257      0x216 build/vendor_Peripheral_src_ch32v20x_gpio.c.o
+                                        0x5b2 (size before relaxing)
+ .debug_str     0x000000000000246d      0x109 build/vendor_Peripheral_src_ch32v20x_dma.c.o
+                                        0x3e9 (size before relaxing)
+ .debug_str     0x0000000000002576      0x328 build/vendor_Peripheral_src_ch32v20x_usart.c.o
+                                        0x6f4 (size before relaxing)
+ .debug_str     0x000000000000289e      0xa04 build/vendor_Peripheral_src_ch32v20x_tim.c.o
+                                        0xeaf (size before relaxing)
+
+.comment        0x0000000000000000       0x33
+ .comment       0x0000000000000000       0x33 build/src_main.c.o
+                                         0x34 (size before relaxing)
+ .comment       0x0000000000000033       0x34 build/src_delay.c.o
+ .comment       0x0000000000000033       0x34 build/src_system_ch32v20x.c.o
+ .comment       0x0000000000000033       0x34 build/src_UART_UART.c.o
+ .comment       0x0000000000000033       0x34 build/src_USB_Device_usb_desc.c.o
+ .comment       0x0000000000000033       0x34 build/src_USB_Device_ch32v20x_usbfs_device.c.o
+ .comment       0x0000000000000033       0x34 build/DAP_Source_DAP.c.o
+ .comment       0x0000000000000033       0x34 build/DAP_Source_DAP_vendor.c.o
+ .comment       0x0000000000000033       0x34 build/DAP_Source_SW_DP.c.o
+ .comment       0x0000000000000033       0x34 build/vendor_Peripheral_src_ch32v20x_rcc.c.o
+ .comment       0x0000000000000033       0x34 build/vendor_Peripheral_src_ch32v20x_gpio.c.o
+ .comment       0x0000000000000033       0x34 build/vendor_Peripheral_src_ch32v20x_dma.c.o
+ .comment       0x0000000000000033       0x34 build/vendor_Peripheral_src_ch32v20x_usart.c.o
+ .comment       0x0000000000000033       0x34 build/vendor_Peripheral_src_ch32v20x_tim.c.o
+
+.debug_frame    0x0000000000000000     0x1120
+ .debug_frame   0x0000000000000000       0x44 build/src_main.c.o
+ .debug_frame   0x0000000000000044       0x50 build/src_delay.c.o
+ .debug_frame   0x0000000000000094       0x30 build/src_system_ch32v20x.c.o
+ .debug_frame   0x00000000000000c4      0x158 build/src_UART_UART.c.o
+ .debug_frame   0x000000000000021c       0x30 build/src_USB_Device_usb_desc.c.o
+ .debug_frame   0x000000000000024c       0xd4 build/src_USB_Device_ch32v20x_usbfs_device.c.o
+ .debug_frame   0x0000000000000320       0xf8 build/DAP_Source_DAP.c.o
+ .debug_frame   0x0000000000000418       0x20 build/DAP_Source_DAP_vendor.c.o
+ .debug_frame   0x0000000000000438       0x40 build/DAP_Source_SW_DP.c.o
+ .debug_frame   0x0000000000000478      0x254 build/vendor_Peripheral_src_ch32v20x_rcc.c.o
+ .debug_frame   0x00000000000006cc      0x170 build/vendor_Peripheral_src_ch32v20x_gpio.c.o
+ .debug_frame   0x000000000000083c       0xcc build/vendor_Peripheral_src_ch32v20x_dma.c.o
+ .debug_frame   0x0000000000000908      0x1e4 build/vendor_Peripheral_src_ch32v20x_usart.c.o
+ .debug_frame   0x0000000000000aec      0x614 build/vendor_Peripheral_src_ch32v20x_tim.c.o
+ .debug_frame   0x0000000000001100       0x20 c:/mounriver/mounriver_studio2/resources/app/resources/win32/components/wch/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib/rv32imac/ilp32\libg_nano.a(lib_a-memcpy.o)
